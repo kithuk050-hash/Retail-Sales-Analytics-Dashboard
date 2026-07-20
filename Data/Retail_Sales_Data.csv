@@ -1,0 +1,1001 @@
+Order ID,Order Date,Customer Name,Customer Segment,State,City,Region,Category,Sub Category,Product Name,Sales,Quantity,Discount,Profit,Sales Person,Ship Mode,Payment Mode
+ORD0001,13-Dec-2025,Customer 280,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 704,2599.94,5,5,595.69,Vikram,Standard,UPI
+ORD0002,18-Aug-2025,Customer 143,Consumer,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 877,5700.2,1,20,768.84,Rahul,First Class,Cash
+ORD0003,14-Jul-2025,Customer 50,Corporate,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 967,9580.69,4,10,628.04,Anita,First Class,Debit Card
+ORD0004,31-May-2025,Customer 186,Home Office,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 296,9736.53,2,15,532.59,Priya,Standard,Credit Card
+ORD0005,06-Jul-2025,Customer 84,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 463,3925.24,2,15,761.19,Rahul,First Class,Debit Card
+ORD0006,06-May-2025,Customer 84,Corporate,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 488,6169.48,2,5,1101.47,Anita,First Class,Credit Card
+ORD0007,03-Feb-2025,Customer 109,Home Office,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 997,8253.67,4,10,1157.92,Anita,Standard,Cash
+ORD0008,03-Oct-2025,Customer 135,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 698,2795.83,3,5,646.53,Vikram,First Class,Cash
+ORD0009,20-Mar-2025,Customer 82,Home Office,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 532,1090.91,8,0,289.39,Sneha,Standard,Cash
+ORD0010,28-Feb-2025,Customer 275,Corporate,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 887,9716.57,5,0,2138.33,Anita,Standard,Debit Card
+ORD0011,02-Apr-2025,Customer 260,Consumer,Delhi,New Delhi,North,Furniture,Table,Table Model 991,9547.4,1,10,2701.65,Anita,First Class,Credit Card
+ORD0012,05-Jul-2025,Customer 158,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 159,6069.66,1,15,241.99,Rahul,First Class,UPI
+ORD0013,07-Mar-2025,Customer 244,Home Office,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 269,9784.25,2,20,2166.81,Anita,First Class,Cash
+ORD0014,29-Nov-2025,Customer 192,Corporate,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 629,7186.9,4,15,2039.55,Vikram,Standard,Credit Card
+ORD0015,04-Jan-2025,Customer 37,Home Office,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 746,5965.43,1,5,1146.02,Priya,Standard,UPI
+ORD0016,09-Mar-2025,Customer 293,Home Office,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 584,2929.08,4,15,259.4,Rahul,Second Class,Cash
+ORD0017,28-Jan-2025,Customer 51,Consumer,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 512,3672.12,7,15,557.27,Anita,Standard,Credit Card
+ORD0018,08-May-2025,Customer 39,Corporate,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 927,1573.79,8,5,180.41,Sneha,Standard,UPI
+ORD0019,06-Sep-2025,Customer 247,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 985,9278.4,2,5,803.3,Vikram,Standard,Credit Card
+ORD0020,23-Dec-2025,Customer 285,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 835,9279.88,5,15,986.57,Vikram,Standard,Credit Card
+ORD0021,02-Sep-2025,Customer 258,Home Office,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 261,7530.16,1,0,470.9,Priya,First Class,UPI
+ORD0022,19-Oct-2025,Customer 127,Home Office,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 708,6817.08,2,5,994.91,Priya,First Class,UPI
+ORD0023,10-Jun-2025,Customer 123,Corporate,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 505,9360.12,6,5,1988.38,Rahul,First Class,Debit Card
+ORD0024,07-Feb-2025,Customer 276,Consumer,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 618,4691.2,1,20,1308.96,Anita,Standard,Debit Card
+ORD0025,10-Nov-2025,Customer 271,Consumer,Karnataka,Bangalore,South,Furniture,Table,Table Model 783,1745.92,5,20,359.46,Sneha,Second Class,UPI
+ORD0026,06-Nov-2025,Customer 108,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 451,7475.68,2,5,845.4,Rahul,First Class,Debit Card
+ORD0027,23-Jan-2025,Customer 2,Corporate,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 889,1104.52,1,15,267.67,Rahul,First Class,Debit Card
+ORD0028,20-Dec-2025,Customer 77,Home Office,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 136,5696.89,7,0,392.01,Anita,First Class,Credit Card
+ORD0029,18-Apr-2025,Customer 128,Home Office,Delhi,New Delhi,North,Furniture,Chair,Chair Model 205,3773.58,5,0,1036.72,Anita,First Class,Cash
+ORD0030,13-Jan-2025,Customer 92,Home Office,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 440,8673.14,4,5,2301.45,Vikram,First Class,Credit Card
+ORD0031,24-Apr-2025,Customer 103,Corporate,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 458,3948.91,2,0,1045.07,Anita,Standard,Credit Card
+ORD0032,23-May-2025,Customer 180,Home Office,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 621,3416.97,7,0,996.81,Vikram,First Class,Debit Card
+ORD0033,02-Nov-2025,Customer 223,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 846,5889.78,3,10,291.92,Anita,Second Class,UPI
+ORD0034,03-Oct-2025,Customer 101,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 541,634.99,5,15,22.49,Priya,First Class,Debit Card
+ORD0035,08-Dec-2025,Customer 210,Corporate,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 512,7253.59,2,10,1209.76,Anita,First Class,Credit Card
+ORD0036,04-Jun-2025,Customer 208,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 953,6837.72,7,5,1359.88,Priya,Second Class,Debit Card
+ORD0037,19-Sep-2025,Customer 243,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 273,4756.88,6,15,969.96,Priya,Second Class,Debit Card
+ORD0038,24-Jan-2025,Customer 126,Corporate,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 725,2401.48,5,5,196.53,Priya,Second Class,Cash
+ORD0039,19-Dec-2025,Customer 3,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 897,5044.9,7,5,413.14,Vikram,Standard,Credit Card
+ORD0040,26-Aug-2025,Customer 272,Home Office,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 709,5662.58,1,0,929.32,Anita,Second Class,Cash
+ORD0041,22-May-2025,Customer 267,Corporate,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 741,4610.68,8,5,1175.57,Rahul,Second Class,Cash
+ORD0042,11-Feb-2025,Customer 71,Consumer,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 336,2862.81,4,10,753.65,Vikram,First Class,Credit Card
+ORD0043,01-Feb-2025,Customer 106,Corporate,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 498,4194.47,7,20,614.41,Sneha,First Class,UPI
+ORD0044,03-Aug-2025,Customer 276,Home Office,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 852,9438.87,1,10,2155.54,Sneha,First Class,Credit Card
+ORD0045,14-Dec-2025,Customer 208,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 269,4959.29,7,15,590.32,Vikram,Standard,UPI
+ORD0046,25-Aug-2025,Customer 94,Consumer,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 366,1022.69,1,15,70.49,Vikram,Second Class,Credit Card
+ORD0047,11-Feb-2025,Customer 241,Consumer,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 867,2926.91,7,15,287.04,Sneha,Standard,Debit Card
+ORD0048,11-Jan-2025,Customer 79,Consumer,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 229,7591.49,1,5,719.98,Vikram,First Class,UPI
+ORD0049,28-Feb-2025,Customer 84,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 210,7715.6,5,5,1515.91,Sneha,Standard,Debit Card
+ORD0050,20-Dec-2025,Customer 125,Consumer,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 813,9426.41,7,5,603.28,Anita,First Class,UPI
+ORD0051,24-Jun-2025,Customer 7,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 942,6682.91,7,0,1179.47,Vikram,Standard,Cash
+ORD0052,19-May-2025,Customer 276,Corporate,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 576,4467.77,3,20,1212.41,Vikram,First Class,Debit Card
+ORD0053,19-Oct-2025,Customer 195,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 129,8839.99,5,5,2056.35,Vikram,Second Class,Credit Card
+ORD0054,22-May-2025,Customer 285,Consumer,Delhi,New Delhi,North,Furniture,Table,Table Model 629,3535.32,5,20,725.79,Rahul,Standard,Credit Card
+ORD0055,09-Jan-2025,Customer 48,Corporate,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 326,6967.97,4,15,1024.6,Vikram,First Class,Credit Card
+ORD0056,09-Oct-2025,Customer 170,Corporate,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 819,4837.95,6,20,560.91,Vikram,Second Class,Debit Card
+ORD0057,20-Dec-2025,Customer 95,Consumer,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 321,3292.37,4,20,881.43,Vikram,Second Class,Debit Card
+ORD0058,01-Oct-2025,Customer 65,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 146,3736.63,4,10,162.68,Priya,First Class,Debit Card
+ORD0059,29-Aug-2025,Customer 246,Corporate,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 448,1205.36,8,0,233.26,Rahul,Standard,Debit Card
+ORD0060,28-Jan-2025,Customer 78,Consumer,Delhi,New Delhi,North,Furniture,Chair,Chair Model 930,5019.12,7,20,940.39,Sneha,Second Class,UPI
+ORD0061,25-Sep-2025,Customer 195,Corporate,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 553,6141.91,7,20,530.79,Anita,First Class,Cash
+ORD0062,17-Apr-2025,Customer 109,Corporate,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 776,6174.38,1,0,1771.41,Priya,Standard,Credit Card
+ORD0063,29-Aug-2025,Customer 150,Consumer,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 337,226.22,3,15,46.91,Anita,First Class,Debit Card
+ORD0064,12-Apr-2025,Customer 218,Consumer,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 657,9254.33,4,20,1807.33,Rahul,First Class,Credit Card
+ORD0065,19-Oct-2025,Customer 148,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 227,1826.04,1,10,344.69,Vikram,First Class,Debit Card
+ORD0066,10-Aug-2025,Customer 166,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 356,4490.04,8,20,179.45,Priya,Standard,Credit Card
+ORD0067,31-Mar-2025,Customer 241,Home Office,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 767,9995.81,1,10,1839.85,Vikram,Second Class,Credit Card
+ORD0068,20-Jun-2025,Customer 165,Home Office,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 207,9696.74,8,15,1182.91,Rahul,Second Class,Cash
+ORD0069,15-Feb-2025,Customer 162,Corporate,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 431,8172.95,7,20,320.17,Priya,Second Class,UPI
+ORD0070,13-Sep-2025,Customer 227,Consumer,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 308,731.2,7,20,88.07,Anita,First Class,Credit Card
+ORD0071,30-Dec-2025,Customer 82,Corporate,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 664,1389.98,8,20,319.46,Priya,First Class,Cash
+ORD0072,30-May-2025,Customer 261,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 379,9481.2,8,5,1607.95,Vikram,Second Class,Cash
+ORD0073,11-Mar-2025,Customer 36,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 891,3959.14,3,20,621.82,Vikram,Second Class,Debit Card
+ORD0074,08-Sep-2025,Customer 77,Corporate,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 651,8407.26,5,20,2351.73,Vikram,Second Class,Debit Card
+ORD0075,03-May-2025,Customer 293,Corporate,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 339,9341.95,8,5,2710.97,Vikram,Standard,Debit Card
+ORD0076,19-Jan-2025,Customer 65,Home Office,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 704,3983.57,7,5,672.55,Anita,Standard,Cash
+ORD0077,21-Mar-2025,Customer 39,Corporate,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 900,7279.95,1,15,1839.89,Anita,Second Class,Cash
+ORD0078,19-Jan-2025,Customer 36,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 746,9550.57,7,15,2417.21,Anita,Standard,UPI
+ORD0079,24-Jan-2025,Customer 167,Consumer,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 400,4548.05,2,10,1209.13,Anita,Second Class,Cash
+ORD0080,10-Feb-2025,Customer 196,Home Office,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 799,5746.1,7,5,502.76,Rahul,Second Class,Credit Card
+ORD0081,27-Aug-2025,Customer 148,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 659,4703.79,5,0,1292.26,Rahul,Standard,Cash
+ORD0082,12-Apr-2025,Customer 197,Corporate,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 209,6965.07,7,15,1715.68,Rahul,Second Class,Debit Card
+ORD0083,17-Oct-2025,Customer 26,Home Office,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 863,415.01,5,15,43.0,Vikram,Second Class,Credit Card
+ORD0084,18-Nov-2025,Customer 21,Corporate,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 907,6284.73,4,5,1269.91,Vikram,Standard,Debit Card
+ORD0085,09-Mar-2025,Customer 277,Corporate,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 643,3401.85,5,15,268.44,Sneha,Second Class,Credit Card
+ORD0086,14-Mar-2025,Customer 116,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 841,8081.48,6,15,2228.25,Vikram,First Class,Debit Card
+ORD0087,11-Dec-2025,Customer 135,Home Office,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 490,5458.41,5,15,694.02,Anita,Standard,Credit Card
+ORD0088,22-Nov-2025,Customer 238,Home Office,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 409,9169.51,6,5,1897.29,Vikram,Standard,Credit Card
+ORD0089,11-Mar-2025,Customer 199,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 479,1337.98,8,5,356.99,Sneha,Second Class,Credit Card
+ORD0090,09-Jul-2025,Customer 112,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 555,6233.39,8,10,300.32,Rahul,Second Class,UPI
+ORD0091,04-Mar-2025,Customer 233,Consumer,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 778,793.39,6,10,69.38,Rahul,First Class,UPI
+ORD0092,11-Oct-2025,Customer 107,Home Office,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 321,7912.39,3,5,491.78,Rahul,Second Class,Credit Card
+ORD0093,31-Mar-2025,Customer 57,Home Office,Telangana,Hyderabad,South,Furniture,Table,Table Model 987,9877.77,3,20,915.31,Priya,Standard,UPI
+ORD0094,04-Aug-2025,Customer 270,Consumer,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 863,354.65,6,10,18.83,Priya,Second Class,Cash
+ORD0095,23-Jan-2025,Customer 267,Corporate,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 569,4629.65,2,5,1302.57,Priya,Standard,Cash
+ORD0096,11-Feb-2025,Customer 165,Home Office,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 251,5004.63,2,15,267.11,Priya,Standard,Debit Card
+ORD0097,21-Aug-2025,Customer 259,Home Office,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 540,3932.86,6,20,639.64,Priya,First Class,UPI
+ORD0098,21-Aug-2025,Customer 205,Corporate,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 847,4414.69,4,5,655.38,Priya,Second Class,Cash
+ORD0099,13-Feb-2025,Customer 48,Corporate,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 198,9545.21,6,15,494.28,Anita,Standard,UPI
+ORD0100,07-Dec-2025,Customer 217,Home Office,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 152,6766.13,6,15,834.94,Anita,First Class,Debit Card
+ORD0101,25-Feb-2025,Customer 180,Home Office,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 476,1716.36,4,15,156.29,Priya,Second Class,Credit Card
+ORD0102,20-May-2025,Customer 159,Corporate,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 459,6168.15,1,10,291.37,Priya,Standard,Credit Card
+ORD0103,29-Sep-2025,Customer 111,Corporate,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 529,1590.37,2,0,116.0,Vikram,Second Class,Credit Card
+ORD0104,27-Jan-2025,Customer 80,Consumer,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 872,7812.99,6,20,1398.96,Sneha,Standard,UPI
+ORD0105,21-Apr-2025,Customer 263,Consumer,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 453,4959.48,7,15,687.12,Vikram,Standard,Debit Card
+ORD0106,22-Jul-2025,Customer 29,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 309,5363.95,8,10,275.46,Anita,Standard,Credit Card
+ORD0107,14-Jul-2025,Customer 273,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 335,275.75,2,15,21.76,Sneha,First Class,Debit Card
+ORD0108,10-Jun-2025,Customer 295,Corporate,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 687,4474.95,1,15,1187.16,Vikram,First Class,Cash
+ORD0109,13-Nov-2025,Customer 236,Home Office,Maharashtra,Mumbai,West,Furniture,Table,Table Model 470,9668.76,1,5,2372.04,Priya,Second Class,UPI
+ORD0110,23-Jun-2025,Customer 114,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 897,5334.83,7,15,1347.74,Rahul,Standard,UPI
+ORD0111,16-Mar-2025,Customer 132,Consumer,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 277,3640.78,6,5,378.89,Sneha,Standard,UPI
+ORD0112,17-Oct-2025,Customer 166,Home Office,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 423,7593.57,8,20,1080.01,Rahul,Second Class,UPI
+ORD0113,17-Sep-2025,Customer 38,Corporate,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 572,8004.03,5,20,352.52,Vikram,Standard,UPI
+ORD0114,25-Oct-2025,Customer 284,Home Office,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 142,6227.08,2,20,785.36,Vikram,First Class,Credit Card
+ORD0115,25-Jun-2025,Customer 44,Home Office,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 761,9585.68,3,15,583.53,Rahul,Standard,Credit Card
+ORD0116,23-Jun-2025,Customer 27,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 762,3766.2,3,10,515.42,Anita,Standard,Debit Card
+ORD0117,20-Jun-2025,Customer 42,Home Office,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 779,2984.64,7,20,741.15,Rahul,Second Class,Debit Card
+ORD0118,12-Jul-2025,Customer 169,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 786,1463.73,7,0,186.47,Sneha,Standard,Cash
+ORD0119,06-Sep-2025,Customer 99,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 240,3226.89,6,5,420.89,Rahul,Standard,Debit Card
+ORD0120,12-Jul-2025,Customer 79,Consumer,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 285,6686.91,1,20,419.69,Sneha,Standard,Cash
+ORD0121,18-Aug-2025,Customer 120,Home Office,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 344,9701.97,4,20,982.15,Anita,Second Class,Credit Card
+ORD0122,15-Sep-2025,Customer 271,Corporate,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 265,4724.46,8,10,1108.03,Rahul,First Class,Credit Card
+ORD0123,31-Dec-2025,Customer 265,Consumer,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 391,8766.35,8,20,2310.58,Priya,Standard,Debit Card
+ORD0124,28-Jun-2025,Customer 14,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 154,1098.79,7,5,273.79,Vikram,First Class,Debit Card
+ORD0125,29-Nov-2025,Customer 172,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 240,2400.48,6,10,654.63,Priya,Second Class,Cash
+ORD0126,10-Jan-2025,Customer 132,Consumer,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 955,4596.29,8,0,1270.71,Rahul,First Class,Cash
+ORD0127,15-Nov-2025,Customer 235,Consumer,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 213,1394.11,5,5,209.06,Vikram,First Class,UPI
+ORD0128,11-Nov-2025,Customer 181,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 684,7241.73,4,10,1066.78,Vikram,Standard,UPI
+ORD0129,18-Jul-2025,Customer 192,Corporate,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 865,4026.45,1,15,184.75,Priya,Second Class,UPI
+ORD0130,30-Jun-2025,Customer 280,Corporate,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 933,7760.71,2,10,569.27,Rahul,First Class,Cash
+ORD0131,23-Aug-2025,Customer 19,Corporate,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 306,8152.68,3,0,1867.06,Priya,Standard,UPI
+ORD0132,19-Jan-2025,Customer 98,Corporate,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 465,9893.4,7,20,1467.69,Priya,First Class,Debit Card
+ORD0133,17-Jul-2025,Customer 174,Consumer,Maharashtra,Mumbai,West,Furniture,Table,Table Model 608,8916.97,7,15,2306.46,Vikram,Second Class,Debit Card
+ORD0134,14-Jun-2025,Customer 53,Consumer,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 435,4419.95,2,5,801.64,Anita,Second Class,Cash
+ORD0135,30-Jun-2025,Customer 223,Corporate,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 754,6959.7,3,10,1056.36,Priya,Standard,Cash
+ORD0136,14-Dec-2025,Customer 225,Consumer,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 229,9537.34,3,5,2452.69,Priya,Standard,Debit Card
+ORD0137,10-Jul-2025,Customer 228,Consumer,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 687,6129.93,1,15,1668.6,Rahul,First Class,Debit Card
+ORD0138,06-Apr-2025,Customer 256,Home Office,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 496,2646.19,5,0,149.45,Sneha,Standard,Debit Card
+ORD0139,09-Sep-2025,Customer 103,Consumer,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 238,9964.38,4,10,2127.35,Priya,Second Class,Credit Card
+ORD0140,29-May-2025,Customer 154,Consumer,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 828,6744.83,6,0,1264.65,Rahul,Second Class,Credit Card
+ORD0141,21-Oct-2025,Customer 189,Corporate,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 922,7945.66,4,0,1114.17,Sneha,Standard,UPI
+ORD0142,07-Feb-2025,Customer 65,Corporate,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 757,5351.82,8,15,1288.9,Priya,Second Class,Cash
+ORD0143,04-Apr-2025,Customer 67,Corporate,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 614,8804.01,3,20,1672.31,Priya,Standard,Credit Card
+ORD0144,23-Sep-2025,Customer 146,Consumer,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 356,9360.43,6,5,1230.95,Rahul,First Class,Debit Card
+ORD0145,25-Oct-2025,Customer 79,Consumer,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 774,5125.22,2,5,988.92,Sneha,First Class,Debit Card
+ORD0146,18-Apr-2025,Customer 293,Corporate,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 732,645.53,2,20,62.08,Priya,Second Class,Debit Card
+ORD0147,07-Feb-2025,Customer 31,Consumer,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 550,8085.94,4,15,884.27,Vikram,Second Class,Cash
+ORD0148,26-Jun-2025,Customer 205,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 878,3263.31,3,10,729.51,Anita,First Class,UPI
+ORD0149,26-Jan-2025,Customer 149,Corporate,Maharashtra,Mumbai,West,Furniture,Table,Table Model 984,2821.22,2,5,226.32,Sneha,Second Class,Credit Card
+ORD0150,21-Sep-2025,Customer 240,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 415,2060.37,6,5,349.37,Vikram,Standard,UPI
+ORD0151,25-May-2025,Customer 254,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 963,2308.42,4,10,120.42,Vikram,Second Class,UPI
+ORD0152,25-Jul-2025,Customer 27,Home Office,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 675,7329.58,5,15,927.08,Rahul,Second Class,Debit Card
+ORD0153,16-Nov-2025,Customer 61,Consumer,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 199,7691.16,8,10,1894.55,Vikram,Second Class,Debit Card
+ORD0154,24-Jan-2025,Customer 20,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 830,6104.14,4,15,976.78,Anita,Second Class,Cash
+ORD0155,21-Jul-2025,Customer 154,Home Office,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 444,3414.07,3,20,374.29,Sneha,First Class,Cash
+ORD0156,26-Feb-2025,Customer 214,Home Office,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 415,8194.34,8,10,1006.35,Priya,First Class,Cash
+ORD0157,26-Sep-2025,Customer 195,Consumer,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 941,7269.72,4,20,1091.27,Rahul,Standard,UPI
+ORD0158,30-Jul-2025,Customer 257,Home Office,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 582,4304.05,6,15,893.63,Priya,First Class,Credit Card
+ORD0159,10-Jun-2025,Customer 89,Corporate,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 645,9981.6,6,15,1660.63,Anita,First Class,Debit Card
+ORD0160,23-May-2025,Customer 286,Corporate,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 330,6178.75,5,5,1756.83,Anita,Second Class,Credit Card
+ORD0161,21-May-2025,Customer 148,Consumer,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 687,4902.07,6,20,1291.33,Sneha,Second Class,Cash
+ORD0162,15-Aug-2025,Customer 132,Home Office,Maharashtra,Mumbai,West,Furniture,Table,Table Model 590,3018.78,1,0,412.34,Rahul,Standard,Debit Card
+ORD0163,26-Jan-2025,Customer 272,Consumer,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 753,1270.42,3,20,114.11,Rahul,Standard,UPI
+ORD0164,09-Oct-2025,Customer 81,Corporate,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 768,1185.34,8,5,54.88,Vikram,Second Class,Credit Card
+ORD0165,29-Apr-2025,Customer 274,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 840,9097.78,1,0,1938.51,Priya,Standard,Cash
+ORD0166,05-Jan-2025,Customer 153,Home Office,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 717,2025.85,8,10,525.07,Priya,Second Class,Debit Card
+ORD0167,28-Aug-2025,Customer 140,Consumer,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 928,8914.75,8,5,2297.91,Priya,Second Class,Credit Card
+ORD0168,01-Jun-2025,Customer 291,Home Office,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 875,7242.26,5,0,1695.81,Rahul,Standard,Cash
+ORD0169,13-Mar-2025,Customer 245,Corporate,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 354,4128.17,2,0,397.11,Priya,Second Class,Cash
+ORD0170,01-Dec-2025,Customer 185,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 341,3159.07,6,20,103.8,Priya,First Class,UPI
+ORD0171,24-Nov-2025,Customer 152,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 729,6923.52,7,10,1471.75,Rahul,Standard,Credit Card
+ORD0172,03-Oct-2025,Customer 112,Consumer,Delhi,New Delhi,North,Furniture,Table,Table Model 796,4275.29,6,20,1103.88,Sneha,Standard,Cash
+ORD0173,08-Oct-2025,Customer 259,Consumer,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 686,9189.0,2,0,601.32,Sneha,Standard,Credit Card
+ORD0174,19-Sep-2025,Customer 229,Consumer,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 564,6866.89,2,20,1045.19,Rahul,First Class,Cash
+ORD0175,22-Jul-2025,Customer 131,Consumer,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 863,6793.12,8,10,1500.06,Rahul,First Class,UPI
+ORD0176,05-Feb-2025,Customer 242,Consumer,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 393,5503.4,2,0,1561.02,Vikram,Standard,Credit Card
+ORD0177,13-Jul-2025,Customer 193,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 799,3869.72,7,15,569.37,Sneha,Standard,Debit Card
+ORD0178,12-Jan-2025,Customer 153,Corporate,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 789,5382.66,7,5,1365.61,Sneha,Second Class,Cash
+ORD0179,27-Feb-2025,Customer 17,Home Office,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 529,1720.19,6,5,480.54,Sneha,Standard,Credit Card
+ORD0180,23-Jan-2025,Customer 206,Corporate,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 339,4575.12,1,0,508.68,Sneha,Standard,UPI
+ORD0181,03-Nov-2025,Customer 165,Consumer,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 409,8194.71,4,20,899.17,Rahul,First Class,Credit Card
+ORD0182,31-Mar-2025,Customer 219,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 607,5655.84,1,20,1413.56,Priya,Second Class,Cash
+ORD0183,03-Oct-2025,Customer 243,Consumer,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 969,4200.94,7,10,563.41,Rahul,Second Class,Credit Card
+ORD0184,18-Jul-2025,Customer 125,Corporate,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 308,9684.3,7,20,1573.68,Anita,First Class,UPI
+ORD0185,05-Nov-2025,Customer 21,Consumer,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 292,705.06,4,15,143.42,Sneha,First Class,Credit Card
+ORD0186,08-Apr-2025,Customer 61,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 872,9578.79,5,0,986.16,Vikram,Standard,Credit Card
+ORD0187,29-Nov-2025,Customer 184,Corporate,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 367,7800.04,6,15,1182.19,Anita,First Class,Cash
+ORD0188,09-Jul-2025,Customer 161,Corporate,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 146,7663.96,8,10,2058.41,Sneha,Standard,Credit Card
+ORD0189,14-Jul-2025,Customer 292,Consumer,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 611,3092.88,7,5,394.24,Sneha,First Class,Debit Card
+ORD0190,07-Oct-2025,Customer 251,Consumer,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 655,4716.12,8,10,388.21,Priya,First Class,UPI
+ORD0191,19-Mar-2025,Customer 5,Consumer,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 617,4241.44,1,5,262.94,Vikram,Second Class,UPI
+ORD0192,10-Oct-2025,Customer 211,Consumer,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 117,6660.99,8,0,344.06,Sneha,First Class,Debit Card
+ORD0193,19-Feb-2025,Customer 269,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 346,8100.44,7,5,581.24,Rahul,First Class,Debit Card
+ORD0194,05-May-2025,Customer 116,Corporate,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 800,3855.91,2,15,577.42,Priya,First Class,UPI
+ORD0195,26-Dec-2025,Customer 88,Consumer,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 611,5616.47,7,0,1174.89,Vikram,First Class,Debit Card
+ORD0196,24-Jan-2025,Customer 39,Home Office,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 387,2451.71,1,20,365.0,Sneha,First Class,UPI
+ORD0197,03-Jun-2025,Customer 84,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 346,5952.95,4,15,1590.74,Sneha,Second Class,Debit Card
+ORD0198,12-Aug-2025,Customer 119,Consumer,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 448,5107.77,2,10,272.88,Sneha,First Class,Cash
+ORD0199,02-Jul-2025,Customer 284,Corporate,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 542,7878.77,5,15,1242.09,Rahul,First Class,Cash
+ORD0200,14-Jul-2025,Customer 79,Home Office,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 498,7188.46,4,0,841.0,Anita,Second Class,UPI
+ORD0201,14-Feb-2025,Customer 96,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 559,3727.19,8,10,244.35,Sneha,First Class,Cash
+ORD0202,16-Jun-2025,Customer 198,Consumer,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 398,5631.35,6,20,1010.89,Vikram,Second Class,UPI
+ORD0203,04-Jun-2025,Customer 138,Corporate,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 249,6916.1,3,5,551.28,Priya,Standard,Cash
+ORD0204,07-May-2025,Customer 254,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 731,7870.13,8,10,810.03,Rahul,Second Class,UPI
+ORD0205,18-Jun-2025,Customer 226,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 540,3455.73,7,20,431.87,Sneha,Standard,Debit Card
+ORD0206,13-Jun-2025,Customer 150,Home Office,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 811,4894.3,4,5,1400.47,Vikram,First Class,Credit Card
+ORD0207,07-Oct-2025,Customer 93,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 886,3777.15,7,20,301.98,Sneha,Standard,Cash
+ORD0208,29-Jul-2025,Customer 256,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 748,8346.56,5,0,2126.21,Anita,Standard,Debit Card
+ORD0209,03-Nov-2025,Customer 246,Home Office,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 510,7932.95,7,0,1287.25,Sneha,First Class,Cash
+ORD0210,01-Jul-2025,Customer 86,Home Office,Telangana,Hyderabad,South,Furniture,Table,Table Model 727,1271.82,2,5,266.32,Priya,First Class,Cash
+ORD0211,23-Sep-2025,Customer 286,Home Office,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 804,1166.34,1,5,201.39,Sneha,Standard,Cash
+ORD0212,01-Jun-2025,Customer 213,Consumer,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 218,3580.68,3,0,611.2,Rahul,Second Class,Debit Card
+ORD0213,23-Dec-2025,Customer 232,Corporate,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 168,3613.34,8,0,576.48,Anita,Standard,UPI
+ORD0214,05-May-2025,Customer 265,Consumer,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 665,6835.97,2,5,1896.85,Rahul,Second Class,Cash
+ORD0215,11-Nov-2025,Customer 102,Corporate,Delhi,New Delhi,North,Furniture,Table,Table Model 706,2026.59,3,15,271.35,Vikram,Second Class,UPI
+ORD0216,02-Oct-2025,Customer 96,Corporate,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 433,7572.79,5,0,1471.67,Rahul,Second Class,UPI
+ORD0217,28-Feb-2025,Customer 179,Corporate,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 965,6050.31,6,20,775.26,Vikram,First Class,Credit Card
+ORD0218,06-Jun-2025,Customer 60,Consumer,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 482,6786.68,2,10,471.44,Rahul,First Class,Cash
+ORD0219,22-Dec-2025,Customer 89,Home Office,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 270,4345.78,7,15,842.54,Vikram,Second Class,Credit Card
+ORD0220,10-Apr-2025,Customer 197,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 617,8682.12,1,0,1485.96,Vikram,Second Class,Cash
+ORD0221,23-Apr-2025,Customer 150,Consumer,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 381,1839.08,8,20,69.36,Rahul,First Class,Debit Card
+ORD0222,18-May-2025,Customer 279,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 655,5587.32,8,0,1079.35,Priya,First Class,Cash
+ORD0223,17-Jan-2025,Customer 231,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 456,7412.69,2,5,885.28,Priya,Second Class,UPI
+ORD0224,26-Mar-2025,Customer 72,Consumer,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 933,8638.28,6,20,1625.66,Rahul,Standard,Debit Card
+ORD0225,17-May-2025,Customer 264,Home Office,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 934,3371.81,3,10,378.77,Priya,Standard,Cash
+ORD0226,31-Dec-2025,Customer 165,Consumer,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 879,7073.98,3,5,759.88,Vikram,Second Class,Credit Card
+ORD0227,17-Feb-2025,Customer 207,Home Office,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 867,3876.69,7,0,807.93,Anita,First Class,Debit Card
+ORD0228,23-Aug-2025,Customer 184,Consumer,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 914,8715.3,1,0,2028.34,Sneha,Second Class,Credit Card
+ORD0229,23-Oct-2025,Customer 67,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 972,3364.08,5,10,418.62,Vikram,Second Class,UPI
+ORD0230,01-Jan-2025,Customer 220,Consumer,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 805,359.56,8,5,55.85,Rahul,First Class,Debit Card
+ORD0231,29-Nov-2025,Customer 85,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 505,2653.81,6,10,547.02,Anita,First Class,Credit Card
+ORD0232,31-Oct-2025,Customer 116,Home Office,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 796,210.65,2,15,11.48,Vikram,Standard,UPI
+ORD0233,16-Jul-2025,Customer 46,Home Office,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 925,7001.5,7,15,369.03,Priya,Standard,Debit Card
+ORD0234,13-Dec-2025,Customer 74,Consumer,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 643,7779.91,7,5,1597.95,Sneha,Standard,Credit Card
+ORD0235,12-Nov-2025,Customer 227,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 188,6355.18,4,5,1747.51,Priya,Standard,UPI
+ORD0236,07-May-2025,Customer 142,Home Office,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 186,9639.84,6,10,2292.06,Rahul,First Class,Debit Card
+ORD0237,20-Jul-2025,Customer 152,Home Office,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 155,2213.37,5,20,348.34,Rahul,Second Class,Cash
+ORD0238,12-Jun-2025,Customer 68,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 981,5377.21,2,0,1595.53,Sneha,Second Class,Debit Card
+ORD0239,04-Feb-2025,Customer 8,Corporate,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 320,9553.64,8,0,517.54,Priya,Standard,Cash
+ORD0240,02-Oct-2025,Customer 276,Home Office,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 256,4351.04,7,15,241.95,Anita,Standard,Debit Card
+ORD0241,29-Nov-2025,Customer 34,Corporate,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 815,5456.62,3,15,990.97,Vikram,First Class,Credit Card
+ORD0242,08-Jun-2025,Customer 90,Consumer,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 112,1336.67,7,20,243.55,Rahul,First Class,UPI
+ORD0243,18-May-2025,Customer 61,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 443,1836.24,5,5,426.82,Vikram,Second Class,UPI
+ORD0244,13-Sep-2025,Customer 291,Consumer,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 476,5062.25,2,20,607.63,Rahul,Second Class,UPI
+ORD0245,07-Jan-2025,Customer 126,Consumer,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 583,2438.36,2,20,74.72,Anita,Second Class,Credit Card
+ORD0246,13-Jun-2025,Customer 139,Consumer,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 685,2400.25,7,5,357.79,Anita,Standard,UPI
+ORD0247,25-May-2025,Customer 160,Corporate,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 188,9549.98,1,0,2571.31,Sneha,Second Class,UPI
+ORD0248,30-Oct-2025,Customer 253,Consumer,Maharashtra,Mumbai,West,Furniture,Table,Table Model 850,7447.84,5,5,1198.97,Sneha,Standard,Credit Card
+ORD0249,01-Jan-2025,Customer 193,Home Office,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 844,5507.14,4,0,1584.67,Anita,Standard,Credit Card
+ORD0250,17-Feb-2025,Customer 23,Consumer,Telangana,Hyderabad,South,Furniture,Table,Table Model 965,9619.61,8,5,2144.34,Sneha,Second Class,Debit Card
+ORD0251,18-Oct-2025,Customer 32,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 778,5153.19,2,15,276.77,Rahul,Standard,Debit Card
+ORD0252,14-Apr-2025,Customer 70,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 211,3316.97,6,10,326.4,Rahul,Standard,Credit Card
+ORD0253,17-Apr-2025,Customer 232,Corporate,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 574,1383.22,7,10,388.9,Anita,Standard,UPI
+ORD0254,31-Dec-2025,Customer 128,Corporate,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 505,2307.2,1,10,177.84,Sneha,Standard,Debit Card
+ORD0255,08-May-2025,Customer 49,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 204,8575.09,7,20,1860.96,Rahul,Standard,UPI
+ORD0256,27-Nov-2025,Customer 44,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 700,8272.0,4,10,1750.12,Anita,Standard,UPI
+ORD0257,19-Jun-2025,Customer 63,Consumer,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 572,8131.13,8,0,2246.38,Priya,Standard,Cash
+ORD0258,20-Apr-2025,Customer 96,Corporate,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 386,3950.75,1,15,308.96,Vikram,Standard,UPI
+ORD0259,09-Oct-2025,Customer 246,Consumer,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 189,6543.33,4,15,902.97,Anita,Second Class,Credit Card
+ORD0260,15-Jul-2025,Customer 184,Corporate,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 657,6381.39,4,20,1459.5,Vikram,Second Class,Debit Card
+ORD0261,24-May-2025,Customer 30,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 642,3325.0,1,5,173.98,Anita,First Class,Credit Card
+ORD0262,23-Apr-2025,Customer 295,Corporate,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 463,2811.96,4,0,677.72,Rahul,Standard,Credit Card
+ORD0263,30-Jun-2025,Customer 291,Home Office,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 245,9157.0,6,0,2068.23,Sneha,Standard,Cash
+ORD0264,23-Apr-2025,Customer 11,Home Office,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 589,572.04,8,0,61.87,Priya,Second Class,Credit Card
+ORD0265,17-Mar-2025,Customer 73,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 966,9204.05,3,10,505.2,Sneha,Second Class,UPI
+ORD0266,11-Mar-2025,Customer 81,Home Office,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 547,5942.96,7,10,686.06,Vikram,First Class,Debit Card
+ORD0267,13-Jul-2025,Customer 158,Home Office,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 805,2387.72,6,20,557.8,Anita,Standard,Credit Card
+ORD0268,05-Nov-2025,Customer 163,Home Office,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 326,8537.42,7,20,325.24,Sneha,Standard,Cash
+ORD0269,15-Feb-2025,Customer 172,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 111,2532.36,2,10,207.58,Anita,Standard,Credit Card
+ORD0270,13-Aug-2025,Customer 215,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 523,7912.8,5,0,490.89,Vikram,Second Class,Debit Card
+ORD0271,18-Dec-2025,Customer 116,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 562,7929.55,8,20,1528.36,Priya,Standard,Debit Card
+ORD0272,24-Mar-2025,Customer 39,Home Office,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 195,927.16,2,5,247.54,Anita,First Class,Cash
+ORD0273,21-Feb-2025,Customer 170,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 294,6151.71,3,15,456.92,Vikram,First Class,Debit Card
+ORD0274,09-Sep-2025,Customer 79,Consumer,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 469,1139.98,4,15,202.85,Priya,Second Class,UPI
+ORD0275,23-Nov-2025,Customer 150,Consumer,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 584,2156.81,8,0,219.43,Priya,Second Class,Cash
+ORD0276,09-Jul-2025,Customer 196,Corporate,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 291,1093.14,5,20,138.7,Vikram,Standard,Debit Card
+ORD0277,23-Dec-2025,Customer 50,Consumer,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 784,8403.37,4,20,381.6,Anita,First Class,Cash
+ORD0278,02-Oct-2025,Customer 244,Home Office,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 341,8439.81,1,20,1136.49,Vikram,Second Class,UPI
+ORD0279,27-Mar-2025,Customer 109,Consumer,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 229,1378.76,3,15,107.85,Priya,Second Class,UPI
+ORD0280,04-Feb-2025,Customer 45,Corporate,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 669,8374.26,3,10,1004.39,Vikram,First Class,Debit Card
+ORD0281,03-Aug-2025,Customer 58,Corporate,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 253,7908.2,1,20,1398.91,Rahul,First Class,UPI
+ORD0282,16-May-2025,Customer 197,Home Office,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 597,8701.26,5,10,2257.75,Sneha,First Class,Cash
+ORD0283,25-Jul-2025,Customer 20,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 439,1609.76,7,20,322.28,Rahul,Standard,Cash
+ORD0284,09-Sep-2025,Customer 51,Consumer,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 237,8210.38,6,10,966.67,Anita,First Class,Cash
+ORD0285,19-Apr-2025,Customer 209,Home Office,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 596,6128.8,7,0,594.4,Sneha,Second Class,UPI
+ORD0286,26-Sep-2025,Customer 292,Consumer,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 277,7153.78,5,15,492.98,Rahul,Standard,UPI
+ORD0287,26-Aug-2025,Customer 259,Corporate,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 750,9196.7,1,5,1043.77,Priya,First Class,UPI
+ORD0288,29-Jun-2025,Customer 177,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 957,1940.32,8,15,352.6,Anita,First Class,UPI
+ORD0289,20-Apr-2025,Customer 114,Home Office,Maharashtra,Mumbai,West,Furniture,Table,Table Model 330,1796.49,1,20,404.13,Rahul,Second Class,Cash
+ORD0290,04-Nov-2025,Customer 5,Consumer,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 358,4846.15,1,5,1002.39,Sneha,Second Class,Debit Card
+ORD0291,24-Sep-2025,Customer 204,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 204,2669.59,8,15,295.09,Priya,First Class,Debit Card
+ORD0292,22-Jun-2025,Customer 142,Home Office,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 432,3125.06,5,0,532.62,Anita,Second Class,Debit Card
+ORD0293,13-Jun-2025,Customer 72,Home Office,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 126,9016.93,4,20,1181.44,Vikram,Second Class,Debit Card
+ORD0294,25-Jun-2025,Customer 114,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 647,5913.63,1,20,1383.81,Vikram,First Class,Debit Card
+ORD0295,13-May-2025,Customer 287,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 796,3079.08,3,15,206.26,Anita,First Class,UPI
+ORD0296,27-Oct-2025,Customer 151,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 971,4320.63,5,10,574.3,Priya,Second Class,UPI
+ORD0297,15-Dec-2025,Customer 196,Home Office,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 405,4827.75,2,5,821.29,Vikram,Standard,Credit Card
+ORD0298,03-Apr-2025,Customer 42,Corporate,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 440,9874.48,7,15,699.17,Rahul,Second Class,UPI
+ORD0299,23-Mar-2025,Customer 251,Consumer,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 232,7659.69,4,5,1448.22,Sneha,Second Class,Cash
+ORD0300,11-Jul-2025,Customer 8,Corporate,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 875,245.76,7,20,19.62,Sneha,Standard,UPI
+ORD0301,22-Feb-2025,Customer 197,Home Office,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 702,2417.4,4,10,285.31,Anita,Standard,UPI
+ORD0302,11-Aug-2025,Customer 69,Corporate,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 601,7332.75,8,20,1180.79,Anita,Standard,Credit Card
+ORD0303,12-Jan-2025,Customer 259,Consumer,Delhi,New Delhi,North,Furniture,Chair,Chair Model 226,7326.25,4,5,716.49,Anita,First Class,UPI
+ORD0304,01-Dec-2025,Customer 11,Consumer,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 806,6020.46,1,0,1297.36,Priya,Second Class,Cash
+ORD0305,18-Dec-2025,Customer 5,Corporate,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 530,4849.08,5,5,467.32,Priya,First Class,Debit Card
+ORD0306,13-Nov-2025,Customer 61,Corporate,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 216,4304.49,3,0,765.75,Priya,Second Class,Credit Card
+ORD0307,21-Jan-2025,Customer 281,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 312,3707.63,4,15,403.53,Vikram,Second Class,Credit Card
+ORD0308,18-Mar-2025,Customer 47,Home Office,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 176,9087.42,2,20,1792.54,Priya,Second Class,Credit Card
+ORD0309,29-May-2025,Customer 185,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 420,690.79,8,5,182.05,Vikram,First Class,UPI
+ORD0310,13-Aug-2025,Customer 138,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 195,6700.88,3,5,852.12,Anita,Second Class,Credit Card
+ORD0311,02-Sep-2025,Customer 216,Home Office,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 916,2863.96,8,15,594.2,Rahul,Standard,Credit Card
+ORD0312,19-Oct-2025,Customer 225,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 725,1216.39,3,20,183.27,Vikram,Second Class,UPI
+ORD0313,14-Aug-2025,Customer 24,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 367,9219.9,8,0,2506.88,Anita,Standard,Credit Card
+ORD0314,06-Dec-2025,Customer 198,Consumer,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 959,4441.91,2,5,735.06,Sneha,First Class,UPI
+ORD0315,09-Sep-2025,Customer 165,Consumer,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 438,8548.34,8,5,544.67,Anita,Standard,Credit Card
+ORD0316,21-Oct-2025,Customer 230,Consumer,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 977,8207.61,7,0,1352.4,Vikram,Second Class,Debit Card
+ORD0317,09-Oct-2025,Customer 1,Consumer,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 910,1205.9,1,15,53.01,Sneha,First Class,Debit Card
+ORD0318,25-Apr-2025,Customer 233,Corporate,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 673,9513.48,8,10,2343.43,Sneha,First Class,Cash
+ORD0319,01-Jul-2025,Customer 150,Home Office,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 634,1317.43,8,5,60.01,Anita,First Class,UPI
+ORD0320,09-Nov-2025,Customer 101,Consumer,Karnataka,Bangalore,South,Furniture,Table,Table Model 223,8254.02,3,15,509.61,Vikram,Standard,Cash
+ORD0321,11-Dec-2025,Customer 64,Corporate,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 568,7620.06,2,0,2146.24,Sneha,First Class,Credit Card
+ORD0322,05-Sep-2025,Customer 261,Consumer,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 808,5621.62,1,15,1375.63,Sneha,Standard,Credit Card
+ORD0323,08-Nov-2025,Customer 128,Corporate,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 507,5140.28,6,15,717.92,Anita,Second Class,Cash
+ORD0324,31-Dec-2025,Customer 284,Home Office,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 322,8462.13,5,20,2074.72,Rahul,Standard,Debit Card
+ORD0325,22-Dec-2025,Customer 166,Home Office,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 218,9817.09,3,5,1678.46,Anita,First Class,Cash
+ORD0326,05-Aug-2025,Customer 7,Home Office,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 209,6807.59,7,20,690.85,Priya,Second Class,Credit Card
+ORD0327,16-Dec-2025,Customer 129,Consumer,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 959,2816.39,4,5,819.24,Priya,First Class,Debit Card
+ORD0328,12-Dec-2025,Customer 288,Consumer,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 860,8177.46,6,0,1668.42,Sneha,Second Class,Credit Card
+ORD0329,17-Dec-2025,Customer 161,Home Office,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 155,9279.55,1,15,1291.17,Priya,First Class,Debit Card
+ORD0330,07-Oct-2025,Customer 101,Home Office,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 298,9132.57,4,10,2089.32,Anita,Second Class,Credit Card
+ORD0331,08-Aug-2025,Customer 143,Home Office,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 370,7403.78,3,0,1068.36,Rahul,Standard,Debit Card
+ORD0332,17-Nov-2025,Customer 155,Corporate,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 908,591.42,3,10,111.91,Sneha,First Class,Debit Card
+ORD0333,16-Sep-2025,Customer 82,Corporate,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 656,9578.48,4,20,450.61,Sneha,Second Class,UPI
+ORD0334,13-Nov-2025,Customer 272,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 674,3444.45,6,10,325.88,Priya,Standard,Debit Card
+ORD0335,28-Feb-2025,Customer 198,Corporate,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 653,9597.19,4,10,1298.91,Anita,Standard,Debit Card
+ORD0336,12-Feb-2025,Customer 50,Consumer,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 891,629.75,8,5,78.77,Sneha,First Class,UPI
+ORD0337,16-Apr-2025,Customer 276,Home Office,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 999,8676.52,4,15,2116.34,Vikram,First Class,UPI
+ORD0338,07-Feb-2025,Customer 28,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 913,4700.41,1,10,232.54,Anita,First Class,UPI
+ORD0339,09-Jan-2025,Customer 200,Home Office,Telangana,Hyderabad,South,Furniture,Table,Table Model 221,4002.72,7,15,573.41,Sneha,Standard,UPI
+ORD0340,18-Dec-2025,Customer 155,Home Office,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 188,3705.46,2,20,209.48,Anita,Second Class,Cash
+ORD0341,20-Jul-2025,Customer 280,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 749,1731.97,8,5,136.99,Rahul,Second Class,Debit Card
+ORD0342,21-Jul-2025,Customer 276,Home Office,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 187,1407.7,3,0,271.94,Anita,Standard,Debit Card
+ORD0343,10-May-2025,Customer 100,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 285,1777.35,3,5,354.09,Sneha,Standard,Cash
+ORD0344,25-Oct-2025,Customer 250,Corporate,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 465,6782.52,5,10,437.82,Rahul,First Class,Credit Card
+ORD0345,18-Jun-2025,Customer 157,Home Office,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 698,9021.16,2,10,1456.6,Rahul,First Class,Debit Card
+ORD0346,25-Nov-2025,Customer 224,Corporate,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 960,3269.5,1,5,729.26,Anita,Standard,Debit Card
+ORD0347,31-Mar-2025,Customer 42,Corporate,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 979,7792.72,6,15,1347.5,Rahul,First Class,Credit Card
+ORD0348,20-Nov-2025,Customer 16,Home Office,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 692,7328.77,2,0,1923.05,Vikram,First Class,Credit Card
+ORD0349,25-Apr-2025,Customer 149,Consumer,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 575,6608.3,8,5,901.73,Sneha,First Class,UPI
+ORD0350,21-Sep-2025,Customer 72,Corporate,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 263,6694.25,1,20,1345.81,Rahul,First Class,Credit Card
+ORD0351,16-May-2025,Customer 190,Consumer,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 143,596.11,6,15,55.4,Rahul,First Class,Debit Card
+ORD0352,24-Sep-2025,Customer 141,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 369,591.07,1,10,38.9,Sneha,First Class,Credit Card
+ORD0353,12-Jul-2025,Customer 115,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 515,5959.25,6,0,1067.69,Anita,Second Class,Cash
+ORD0354,26-Nov-2025,Customer 144,Consumer,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 253,4511.01,3,5,289.93,Rahul,Standard,Debit Card
+ORD0355,04-Sep-2025,Customer 246,Corporate,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 315,4263.21,4,10,938.18,Sneha,Standard,Cash
+ORD0356,20-Sep-2025,Customer 21,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 250,5820.17,3,5,457.94,Priya,Standard,Debit Card
+ORD0357,21-Apr-2025,Customer 230,Home Office,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 582,8809.39,1,10,2438.56,Vikram,Standard,Credit Card
+ORD0358,18-Dec-2025,Customer 176,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 710,6307.48,3,20,606.34,Sneha,Standard,Credit Card
+ORD0359,16-Sep-2025,Customer 215,Consumer,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 720,362.31,2,20,88.73,Priya,Standard,Cash
+ORD0360,04-Oct-2025,Customer 1,Home Office,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 764,1113.26,2,5,301.13,Vikram,First Class,Cash
+ORD0361,15-Jul-2025,Customer 180,Home Office,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 923,2448.97,7,15,569.11,Sneha,Standard,Cash
+ORD0362,06-Oct-2025,Customer 210,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 293,9118.84,4,0,1101.71,Priya,First Class,UPI
+ORD0363,11-Jun-2025,Customer 210,Corporate,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 209,3875.29,1,5,840.71,Rahul,Second Class,Debit Card
+ORD0364,31-Jul-2025,Customer 283,Home Office,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 594,6196.43,6,15,1386.41,Rahul,Second Class,Cash
+ORD0365,04-Dec-2025,Customer 61,Home Office,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 335,7787.11,6,15,1704.95,Vikram,First Class,Credit Card
+ORD0366,17-Dec-2025,Customer 27,Consumer,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 498,7903.6,7,20,1450.36,Priya,Standard,Credit Card
+ORD0367,08-Nov-2025,Customer 20,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 493,827.99,2,5,114.02,Vikram,First Class,Debit Card
+ORD0368,03-Dec-2025,Customer 266,Corporate,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 299,6474.85,3,15,243.96,Priya,First Class,Credit Card
+ORD0369,14-Feb-2025,Customer 142,Corporate,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 461,3725.45,1,0,1094.95,Vikram,Second Class,Credit Card
+ORD0370,14-Oct-2025,Customer 299,Corporate,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 455,9207.94,2,20,931.14,Anita,Standard,Credit Card
+ORD0371,14-Oct-2025,Customer 38,Home Office,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 401,2758.85,1,15,445.72,Anita,Standard,Debit Card
+ORD0372,05-May-2025,Customer 174,Corporate,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 797,9667.34,8,20,1458.87,Vikram,First Class,UPI
+ORD0373,28-Apr-2025,Customer 162,Corporate,Delhi,New Delhi,North,Furniture,Table,Table Model 461,3950.2,2,5,846.24,Sneha,First Class,UPI
+ORD0374,02-Apr-2025,Customer 244,Corporate,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 462,1111.49,5,10,65.59,Rahul,First Class,Debit Card
+ORD0375,04-May-2025,Customer 136,Consumer,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 334,5090.19,4,5,527.93,Rahul,Standard,Debit Card
+ORD0376,05-Oct-2025,Customer 22,Corporate,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 480,6822.96,2,15,1285.83,Sneha,Second Class,Cash
+ORD0377,24-Apr-2025,Customer 296,Consumer,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 155,9847.07,3,20,985.36,Sneha,Second Class,Cash
+ORD0378,03-Mar-2025,Customer 266,Corporate,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 423,4058.43,6,5,646.5,Priya,Standard,Credit Card
+ORD0379,15-May-2025,Customer 122,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 582,3743.7,6,10,324.91,Sneha,Second Class,Debit Card
+ORD0380,25-Jul-2025,Customer 144,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 284,4307.11,4,10,565.39,Sneha,Standard,Credit Card
+ORD0381,18-Mar-2025,Customer 243,Consumer,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 280,5642.33,4,15,474.04,Vikram,Second Class,Credit Card
+ORD0382,18-Oct-2025,Customer 25,Corporate,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 201,7896.26,6,10,811.29,Rahul,Standard,Credit Card
+ORD0383,04-Jul-2025,Customer 287,Home Office,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 929,4608.58,2,10,483.63,Anita,Second Class,UPI
+ORD0384,26-May-2025,Customer 182,Corporate,Delhi,New Delhi,North,Furniture,Table,Table Model 789,5853.17,4,20,431.0,Sneha,Second Class,Cash
+ORD0385,24-Nov-2025,Customer 173,Corporate,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 746,4744.77,5,5,1243.44,Sneha,First Class,Cash
+ORD0386,30-Dec-2025,Customer 137,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 760,2436.54,6,10,495.23,Vikram,Second Class,Cash
+ORD0387,06-Mar-2025,Customer 121,Home Office,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 357,4257.09,8,5,1100.68,Priya,Standard,Credit Card
+ORD0388,14-Jan-2025,Customer 204,Home Office,Delhi,New Delhi,North,Furniture,Chair,Chair Model 883,9380.58,2,15,1614.48,Priya,Standard,Debit Card
+ORD0389,15-Aug-2025,Customer 65,Consumer,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 639,3231.83,7,5,741.38,Rahul,Standard,UPI
+ORD0390,08-Oct-2025,Customer 228,Consumer,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 814,4778.5,8,20,1260.16,Sneha,Standard,Cash
+ORD0391,27-Jun-2025,Customer 247,Home Office,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 332,5329.91,7,20,572.51,Priya,Second Class,Debit Card
+ORD0392,11-Mar-2025,Customer 177,Corporate,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 580,3175.01,3,0,574.13,Sneha,Standard,Cash
+ORD0393,04-Jan-2025,Customer 281,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 293,8020.05,7,20,704.19,Vikram,First Class,Cash
+ORD0394,05-Aug-2025,Customer 123,Home Office,Delhi,New Delhi,North,Furniture,Chair,Chair Model 882,8318.58,7,5,921.24,Sneha,First Class,Debit Card
+ORD0395,29-May-2025,Customer 57,Home Office,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 566,4246.46,5,0,405.97,Sneha,Second Class,Debit Card
+ORD0396,01-Oct-2025,Customer 12,Consumer,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 204,3342.31,4,5,191.88,Anita,Second Class,Credit Card
+ORD0397,22-Apr-2025,Customer 176,Corporate,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 419,2481.54,1,5,120.8,Vikram,Second Class,Cash
+ORD0398,20-Jul-2025,Customer 37,Home Office,West Bengal,Kolkata,East,Furniture,Table,Table Model 581,8466.75,2,5,499.62,Rahul,Standard,Debit Card
+ORD0399,18-Jan-2025,Customer 102,Corporate,Delhi,New Delhi,North,Furniture,Chair,Chair Model 852,3971.02,4,15,384.36,Priya,First Class,Credit Card
+ORD0400,22-Jan-2025,Customer 282,Home Office,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 225,9374.91,5,5,1896.46,Anita,Second Class,Debit Card
+ORD0401,16-Jun-2025,Customer 8,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 913,9738.09,4,5,1979.05,Anita,First Class,UPI
+ORD0402,21-Mar-2025,Customer 191,Consumer,Delhi,New Delhi,North,Furniture,Chair,Chair Model 354,5894.55,1,15,1220.77,Rahul,Second Class,UPI
+ORD0403,24-Feb-2025,Customer 65,Corporate,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 338,785.8,1,5,173.14,Anita,First Class,Debit Card
+ORD0404,09-May-2025,Customer 21,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 823,6954.65,1,10,1537.67,Vikram,First Class,Debit Card
+ORD0405,28-Aug-2025,Customer 141,Home Office,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 981,5753.68,4,20,672.7,Sneha,Standard,UPI
+ORD0406,01-Jan-2025,Customer 260,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 851,8230.3,5,20,1002.27,Rahul,Standard,Debit Card
+ORD0407,08-Apr-2025,Customer 269,Home Office,Telangana,Hyderabad,South,Furniture,Table,Table Model 609,6651.24,2,20,1561.46,Sneha,Standard,Debit Card
+ORD0408,23-Jan-2025,Customer 67,Consumer,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 994,1282.55,6,20,249.74,Priya,Standard,UPI
+ORD0409,27-Sep-2025,Customer 132,Consumer,Delhi,New Delhi,North,Furniture,Chair,Chair Model 475,5795.92,1,15,1156.17,Rahul,First Class,UPI
+ORD0410,24-Nov-2025,Customer 32,Corporate,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 671,9298.36,8,0,1552.96,Vikram,Second Class,UPI
+ORD0411,21-Apr-2025,Customer 266,Consumer,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 203,7396.14,1,10,439.95,Rahul,First Class,Cash
+ORD0412,13-Oct-2025,Customer 213,Home Office,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 208,5786.27,4,5,1068.18,Sneha,Second Class,Cash
+ORD0413,16-Sep-2025,Customer 173,Home Office,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 261,1834.73,2,5,334.82,Sneha,First Class,Cash
+ORD0414,09-Aug-2025,Customer 166,Home Office,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 346,8479.57,6,15,1916.77,Sneha,First Class,Credit Card
+ORD0415,23-Jul-2025,Customer 1,Home Office,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 135,3728.08,5,15,547.56,Anita,First Class,UPI
+ORD0416,11-Jun-2025,Customer 12,Home Office,Telangana,Hyderabad,South,Furniture,Table,Table Model 942,3143.27,1,5,310.26,Anita,First Class,Credit Card
+ORD0417,26-Oct-2025,Customer 128,Consumer,Karnataka,Bangalore,South,Furniture,Table,Table Model 362,1729.85,6,10,227.94,Anita,Standard,Cash
+ORD0418,20-Dec-2025,Customer 296,Consumer,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 709,7291.09,2,15,570.35,Anita,Standard,Cash
+ORD0419,03-Mar-2025,Customer 117,Home Office,Karnataka,Bangalore,South,Furniture,Table,Table Model 768,8821.97,6,15,1227.4,Sneha,Standard,Cash
+ORD0420,15-Sep-2025,Customer 114,Consumer,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 151,3329.3,1,20,224.38,Vikram,Second Class,UPI
+ORD0421,20-Oct-2025,Customer 26,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 508,1650.52,7,10,100.08,Anita,Standard,Cash
+ORD0422,07-Sep-2025,Customer 203,Home Office,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 685,7667.92,3,15,1340.54,Rahul,First Class,Credit Card
+ORD0423,10-Dec-2025,Customer 212,Corporate,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 474,3369.43,7,20,176.55,Anita,Standard,Debit Card
+ORD0424,12-Nov-2025,Customer 227,Home Office,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 249,7742.88,1,5,2260.25,Vikram,Standard,Credit Card
+ORD0425,28-Jan-2025,Customer 125,Home Office,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 251,7625.79,3,0,595.52,Anita,Standard,Debit Card
+ORD0426,03-Oct-2025,Customer 109,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 659,4817.66,8,10,444.44,Sneha,Second Class,Cash
+ORD0427,29-Mar-2025,Customer 31,Corporate,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 305,3890.75,1,20,159.02,Sneha,Second Class,UPI
+ORD0428,04-Dec-2025,Customer 185,Consumer,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 119,4008.72,2,10,824.78,Anita,First Class,Cash
+ORD0429,30-Sep-2025,Customer 46,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 303,9057.95,2,15,2279.82,Sneha,Second Class,UPI
+ORD0430,10-Jan-2025,Customer 178,Home Office,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 460,3468.98,5,15,766.98,Anita,First Class,Debit Card
+ORD0431,16-Jan-2025,Customer 285,Corporate,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 330,6332.77,1,15,1631.32,Rahul,Second Class,Cash
+ORD0432,18-Dec-2025,Customer 117,Corporate,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 346,5303.03,7,20,1316.08,Sneha,Standard,Cash
+ORD0433,25-Oct-2025,Customer 278,Home Office,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 919,5513.89,8,5,1147.54,Rahul,Standard,Debit Card
+ORD0434,17-Oct-2025,Customer 81,Corporate,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 169,4414.63,3,5,922.91,Sneha,First Class,UPI
+ORD0435,05-Jun-2025,Customer 227,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 941,7701.26,1,15,2120.15,Anita,Standard,Credit Card
+ORD0436,07-Nov-2025,Customer 291,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 336,7671.99,1,20,1413.46,Sneha,Standard,Credit Card
+ORD0437,06-Nov-2025,Customer 241,Home Office,West Bengal,Kolkata,East,Furniture,Table,Table Model 765,6943.78,2,15,475.8,Anita,Standard,Cash
+ORD0438,08-Jan-2025,Customer 139,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 327,2093.95,3,0,318.59,Rahul,Standard,UPI
+ORD0439,07-Aug-2025,Customer 208,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 722,6941.05,8,15,1783.13,Vikram,First Class,Debit Card
+ORD0440,22-Jan-2025,Customer 126,Home Office,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 650,5302.36,1,15,791.25,Vikram,First Class,UPI
+ORD0441,05-Jun-2025,Customer 147,Corporate,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 270,2060.53,1,15,277.16,Vikram,Second Class,UPI
+ORD0442,14-Sep-2025,Customer 58,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 897,8332.96,8,15,480.06,Sneha,First Class,Credit Card
+ORD0443,31-Dec-2025,Customer 104,Corporate,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 192,444.14,8,15,81.09,Anita,Second Class,Credit Card
+ORD0444,13-Feb-2025,Customer 269,Home Office,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 493,1318.82,2,15,255.22,Sneha,First Class,Credit Card
+ORD0445,04-Dec-2025,Customer 77,Consumer,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 989,7728.95,1,10,1401.82,Rahul,Standard,UPI
+ORD0446,09-Mar-2025,Customer 104,Consumer,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 737,3030.05,8,5,225.4,Anita,Standard,Cash
+ORD0447,29-Oct-2025,Customer 244,Corporate,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 519,6158.24,1,15,581.77,Vikram,Standard,UPI
+ORD0448,28-Jun-2025,Customer 19,Consumer,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 974,679.4,4,5,39.93,Priya,First Class,Debit Card
+ORD0449,26-May-2025,Customer 294,Home Office,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 281,4286.18,2,5,365.76,Vikram,First Class,Debit Card
+ORD0450,07-Aug-2025,Customer 282,Consumer,Karnataka,Bangalore,South,Furniture,Table,Table Model 399,3811.98,6,15,915.13,Vikram,Standard,UPI
+ORD0451,25-Feb-2025,Customer 293,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 744,5341.53,7,5,1057.69,Sneha,Standard,Cash
+ORD0452,22-Oct-2025,Customer 182,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 729,4385.13,5,10,460.07,Sneha,Second Class,Cash
+ORD0453,13-Jan-2025,Customer 239,Home Office,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 915,7144.15,4,5,324.31,Priya,First Class,Credit Card
+ORD0454,19-Apr-2025,Customer 6,Home Office,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 306,3471.16,1,20,803.61,Anita,Second Class,UPI
+ORD0455,24-Jun-2025,Customer 203,Home Office,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 682,7716.92,6,0,1708.98,Sneha,Standard,Credit Card
+ORD0456,04-Sep-2025,Customer 80,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 571,9178.4,8,0,1940.43,Sneha,Second Class,Cash
+ORD0457,10-Jan-2025,Customer 107,Home Office,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 801,5736.44,5,10,1025.64,Anita,Second Class,UPI
+ORD0458,20-Oct-2025,Customer 200,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 709,9839.46,6,20,2367.39,Priya,Second Class,Debit Card
+ORD0459,04-Jun-2025,Customer 111,Home Office,West Bengal,Kolkata,East,Furniture,Table,Table Model 409,1050.62,7,5,144.88,Rahul,Standard,Debit Card
+ORD0460,20-Mar-2025,Customer 98,Corporate,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 595,5158.75,8,15,1347.67,Sneha,Second Class,Debit Card
+ORD0461,25-Sep-2025,Customer 60,Consumer,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 418,2210.83,3,0,364.44,Priya,First Class,UPI
+ORD0462,09-Jun-2025,Customer 108,Corporate,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 305,5301.66,2,10,241.86,Rahul,Second Class,Debit Card
+ORD0463,08-Jan-2025,Customer 287,Home Office,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 204,2872.01,2,5,325.71,Rahul,First Class,Debit Card
+ORD0464,29-Mar-2025,Customer 37,Corporate,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 727,9444.12,3,10,1733.19,Anita,First Class,Cash
+ORD0465,28-Jan-2025,Customer 45,Corporate,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 501,9052.27,8,0,692.33,Rahul,First Class,Cash
+ORD0466,27-Aug-2025,Customer 291,Consumer,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 195,8210.93,6,20,407.56,Vikram,Standard,Cash
+ORD0467,12-Nov-2025,Customer 133,Corporate,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 501,4811.35,8,5,389.38,Rahul,First Class,Debit Card
+ORD0468,25-Aug-2025,Customer 88,Corporate,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 886,840.58,1,0,115.88,Anita,First Class,Credit Card
+ORD0469,30-Sep-2025,Customer 237,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 704,3393.52,2,0,841.96,Vikram,Standard,Credit Card
+ORD0470,30-Oct-2025,Customer 221,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 680,847.39,7,5,210.56,Anita,First Class,Credit Card
+ORD0471,28-Feb-2025,Customer 238,Corporate,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 668,7445.8,2,20,1780.94,Priya,Second Class,Credit Card
+ORD0472,14-Jul-2025,Customer 168,Corporate,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 760,6917.99,2,20,1541.58,Priya,Standard,Credit Card
+ORD0473,30-May-2025,Customer 200,Home Office,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 691,7619.36,1,5,1205.71,Vikram,Standard,Credit Card
+ORD0474,26-Jun-2025,Customer 46,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 108,9201.32,5,15,1973.2,Sneha,First Class,Cash
+ORD0475,14-Oct-2025,Customer 184,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 981,9030.54,6,0,453.43,Anita,Standard,Credit Card
+ORD0476,11-Aug-2025,Customer 280,Consumer,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 778,6327.1,7,15,863.7,Rahul,Second Class,Credit Card
+ORD0477,10-Dec-2025,Customer 65,Consumer,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 111,8431.63,6,5,987.49,Priya,First Class,UPI
+ORD0478,25-Nov-2025,Customer 213,Corporate,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 907,9754.76,7,5,645.43,Sneha,Second Class,Credit Card
+ORD0479,06-Nov-2025,Customer 4,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 610,3970.2,8,5,363.07,Rahul,First Class,Debit Card
+ORD0480,27-Dec-2025,Customer 189,Consumer,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 694,527.93,6,0,101.38,Vikram,First Class,UPI
+ORD0481,09-Nov-2025,Customer 46,Consumer,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 583,4756.38,5,0,860.14,Priya,First Class,Debit Card
+ORD0482,21-Oct-2025,Customer 170,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 461,4794.91,1,20,1229.96,Anita,Second Class,Credit Card
+ORD0483,19-Nov-2025,Customer 243,Home Office,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 273,7324.32,5,20,696.62,Sneha,Standard,Debit Card
+ORD0484,23-May-2025,Customer 130,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 730,4950.65,5,5,848.54,Anita,Second Class,Debit Card
+ORD0485,09-Jul-2025,Customer 90,Corporate,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 901,9119.29,3,5,1913.13,Rahul,Second Class,Credit Card
+ORD0486,20-Mar-2025,Customer 254,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 888,9679.99,2,20,2550.54,Vikram,Standard,Cash
+ORD0487,16-May-2025,Customer 60,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 271,5862.02,4,10,314.1,Vikram,Second Class,Cash
+ORD0488,16-Mar-2025,Customer 272,Corporate,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 112,3922.05,4,15,602.61,Anita,Second Class,Cash
+ORD0489,10-Aug-2025,Customer 140,Corporate,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 376,1154.17,1,20,218.55,Anita,Standard,Debit Card
+ORD0490,29-Oct-2025,Customer 100,Home Office,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 445,7776.88,8,5,1777.63,Rahul,Second Class,UPI
+ORD0491,17-Aug-2025,Customer 180,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 842,4230.24,1,20,236.8,Anita,Second Class,Credit Card
+ORD0492,22-Apr-2025,Customer 63,Home Office,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 222,757.44,2,20,147.06,Priya,First Class,Credit Card
+ORD0493,28-Aug-2025,Customer 39,Home Office,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 564,8980.82,3,5,972.93,Anita,Second Class,Debit Card
+ORD0494,31-Jan-2025,Customer 133,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 282,7815.64,5,15,1032.82,Vikram,Standard,Cash
+ORD0495,09-Aug-2025,Customer 112,Home Office,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 758,6525.74,3,0,561.01,Priya,Second Class,Debit Card
+ORD0496,10-Jan-2025,Customer 255,Consumer,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 768,5799.18,2,10,1358.8,Priya,Standard,Cash
+ORD0497,29-Dec-2025,Customer 252,Corporate,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 546,9065.25,6,20,280.35,Vikram,First Class,UPI
+ORD0498,02-Oct-2025,Customer 184,Corporate,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 798,9550.72,7,15,623.67,Anita,Second Class,UPI
+ORD0499,24-Aug-2025,Customer 149,Home Office,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 307,5439.34,6,10,326.98,Rahul,First Class,UPI
+ORD0500,03-Jul-2025,Customer 250,Consumer,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 747,7019.65,5,0,1457.66,Vikram,First Class,Credit Card
+ORD0501,19-Jul-2025,Customer 33,Home Office,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 758,7253.44,1,20,650.06,Anita,Second Class,Cash
+ORD0502,19-Apr-2025,Customer 268,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 794,3509.64,1,0,531.28,Sneha,Standard,Credit Card
+ORD0503,13-Nov-2025,Customer 24,Consumer,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 818,4991.17,3,0,837.54,Rahul,Standard,Credit Card
+ORD0504,02-Feb-2025,Customer 55,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 609,4670.61,2,5,1185.58,Sneha,First Class,Credit Card
+ORD0505,17-Dec-2025,Customer 295,Home Office,Karnataka,Bangalore,South,Furniture,Table,Table Model 240,8152.91,6,15,946.22,Anita,Standard,UPI
+ORD0506,28-Mar-2025,Customer 190,Home Office,Telangana,Hyderabad,South,Furniture,Table,Table Model 268,1383.31,2,5,324.23,Vikram,Standard,UPI
+ORD0507,11-Feb-2025,Customer 4,Consumer,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 283,7821.08,7,0,2110.96,Priya,First Class,Debit Card
+ORD0508,30-Jul-2025,Customer 123,Consumer,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 725,2220.37,3,10,379.18,Priya,First Class,Credit Card
+ORD0509,03-Jan-2025,Customer 286,Consumer,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 296,6346.48,2,10,805.77,Priya,First Class,UPI
+ORD0510,10-Apr-2025,Customer 58,Consumer,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 801,4749.32,4,5,541.93,Vikram,Second Class,Credit Card
+ORD0511,09-May-2025,Customer 172,Home Office,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 924,6519.64,1,10,602.4,Vikram,Standard,UPI
+ORD0512,01-Mar-2025,Customer 37,Consumer,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 838,1748.85,3,0,299.52,Vikram,First Class,Debit Card
+ORD0513,20-Feb-2025,Customer 122,Home Office,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 522,2454.62,6,0,322.86,Rahul,Second Class,Credit Card
+ORD0514,09-Nov-2025,Customer 233,Consumer,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 496,732.53,8,15,52.18,Anita,Standard,Cash
+ORD0515,17-Jan-2025,Customer 292,Consumer,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 387,9760.45,6,5,1258.83,Rahul,Standard,Cash
+ORD0516,23-Nov-2025,Customer 88,Home Office,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 666,2354.56,6,10,449.51,Rahul,Standard,Cash
+ORD0517,08-Aug-2025,Customer 127,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 435,8402.49,8,10,366.57,Vikram,First Class,Credit Card
+ORD0518,29-Aug-2025,Customer 259,Consumer,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 535,4294.16,1,0,257.71,Sneha,Second Class,Cash
+ORD0519,21-Dec-2025,Customer 209,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 235,2557.01,8,20,558.12,Anita,Second Class,Credit Card
+ORD0520,20-Oct-2025,Customer 299,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 565,6756.55,8,5,1492.02,Vikram,Standard,Cash
+ORD0521,06-Feb-2025,Customer 198,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 440,7098.24,8,0,1881.71,Sneha,Standard,Debit Card
+ORD0522,21-Jun-2025,Customer 29,Home Office,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 790,7919.38,4,0,1624.37,Anita,Standard,UPI
+ORD0523,27-Dec-2025,Customer 35,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 826,3782.6,1,5,783.16,Rahul,Standard,Debit Card
+ORD0524,26-Dec-2025,Customer 108,Home Office,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 879,7426.32,8,20,1840.11,Rahul,Second Class,Debit Card
+ORD0525,20-Aug-2025,Customer 249,Home Office,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 639,2916.02,7,0,417.58,Priya,Second Class,Debit Card
+ORD0526,20-Jul-2025,Customer 92,Corporate,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 178,2045.87,2,15,116.26,Priya,Standard,Debit Card
+ORD0527,18-Nov-2025,Customer 12,Corporate,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 526,1674.88,8,5,293.39,Sneha,Standard,Cash
+ORD0528,29-Apr-2025,Customer 267,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 443,3056.86,1,0,169.68,Vikram,First Class,Debit Card
+ORD0529,16-Aug-2025,Customer 235,Corporate,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 680,6014.9,8,20,1446.44,Rahul,Second Class,Credit Card
+ORD0530,26-May-2025,Customer 234,Consumer,Maharashtra,Mumbai,West,Furniture,Table,Table Model 733,9713.1,6,0,845.86,Rahul,First Class,Debit Card
+ORD0531,12-Jun-2025,Customer 295,Consumer,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 551,1780.3,3,0,107.33,Anita,Second Class,Credit Card
+ORD0532,18-Aug-2025,Customer 277,Consumer,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 646,6722.42,1,10,517.53,Anita,Standard,UPI
+ORD0533,07-Oct-2025,Customer 260,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 762,9292.55,8,5,428.14,Anita,Second Class,Debit Card
+ORD0534,21-Jan-2025,Customer 72,Home Office,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 664,3519.11,8,0,819.64,Priya,Second Class,UPI
+ORD0535,25-Nov-2025,Customer 100,Home Office,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 639,3702.46,8,10,199.04,Rahul,Second Class,Credit Card
+ORD0536,21-Jul-2025,Customer 100,Corporate,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 425,6835.22,8,0,2009.28,Sneha,First Class,UPI
+ORD0537,10-Jul-2025,Customer 7,Corporate,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 453,7216.44,3,15,919.43,Anita,Second Class,Cash
+ORD0538,28-May-2025,Customer 84,Home Office,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 534,7466.97,8,15,1761.62,Vikram,Standard,UPI
+ORD0539,03-Feb-2025,Customer 193,Consumer,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 106,9886.15,8,20,2735.1,Vikram,First Class,Debit Card
+ORD0540,15-Jul-2025,Customer 149,Home Office,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 602,7160.42,8,5,678.91,Priya,Second Class,Debit Card
+ORD0541,03-Jun-2025,Customer 242,Consumer,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 769,2400.3,8,0,212.44,Anita,Second Class,Credit Card
+ORD0542,04-Feb-2025,Customer 186,Home Office,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 592,478.74,4,10,78.16,Sneha,Second Class,Debit Card
+ORD0543,13-May-2025,Customer 84,Home Office,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 159,3857.38,2,20,132.64,Rahul,Second Class,Cash
+ORD0544,02-Jul-2025,Customer 25,Corporate,West Bengal,Kolkata,East,Furniture,Table,Table Model 398,718.31,3,10,104.07,Sneha,First Class,UPI
+ORD0545,06-Oct-2025,Customer 166,Corporate,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 946,7693.96,3,20,1678.49,Anita,Second Class,Debit Card
+ORD0546,25-May-2025,Customer 191,Corporate,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 521,8268.49,6,0,696.52,Anita,Standard,UPI
+ORD0547,27-Sep-2025,Customer 273,Home Office,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 664,8349.42,4,20,1530.93,Priya,Second Class,Cash
+ORD0548,13-Mar-2025,Customer 227,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 635,4899.28,1,10,1042.38,Anita,Standard,Debit Card
+ORD0549,07-Jun-2025,Customer 65,Consumer,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 233,1461.4,4,5,317.14,Priya,Second Class,UPI
+ORD0550,04-Dec-2025,Customer 263,Home Office,Karnataka,Bangalore,South,Furniture,Table,Table Model 160,616.67,7,0,35.89,Vikram,Standard,Debit Card
+ORD0551,16-Apr-2025,Customer 103,Consumer,Karnataka,Bangalore,South,Furniture,Table,Table Model 786,7594.59,1,0,2126.67,Anita,Standard,UPI
+ORD0552,10-Nov-2025,Customer 124,Home Office,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 683,3651.59,6,20,822.34,Priya,Standard,UPI
+ORD0553,03-Oct-2025,Customer 3,Home Office,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 201,9649.79,4,5,2609.45,Rahul,First Class,Cash
+ORD0554,01-Jul-2025,Customer 195,Corporate,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 319,4508.73,3,0,429.29,Sneha,Standard,Cash
+ORD0555,04-Jul-2025,Customer 148,Home Office,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 839,1281.1,8,5,216.45,Priya,Standard,Debit Card
+ORD0556,16-Aug-2025,Customer 116,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 517,4678.07,5,10,990.64,Anita,Second Class,Credit Card
+ORD0557,22-Jul-2025,Customer 225,Home Office,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 774,1957.11,6,15,397.34,Priya,Standard,Credit Card
+ORD0558,12-Apr-2025,Customer 174,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 709,7466.04,2,5,456.75,Vikram,Standard,Credit Card
+ORD0559,26-Nov-2025,Customer 205,Corporate,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 587,7695.21,5,20,1372.92,Sneha,Second Class,Cash
+ORD0560,29-Apr-2025,Customer 69,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 201,1258.76,8,10,204.34,Priya,Standard,Cash
+ORD0561,15-Nov-2025,Customer 50,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 776,6124.92,7,10,478.87,Sneha,Second Class,Cash
+ORD0562,04-Oct-2025,Customer 280,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 882,5004.45,8,10,878.83,Priya,Second Class,UPI
+ORD0563,13-Oct-2025,Customer 156,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 268,4537.05,7,0,264.12,Vikram,Second Class,Credit Card
+ORD0564,04-Dec-2025,Customer 284,Home Office,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 652,7687.31,8,20,1527.9,Sneha,Second Class,Cash
+ORD0565,13-Jul-2025,Customer 181,Corporate,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 428,4035.57,1,15,737.55,Priya,Standard,UPI
+ORD0566,08-Aug-2025,Customer 177,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 521,7698.9,1,10,1040.46,Anita,Standard,Credit Card
+ORD0567,28-Feb-2025,Customer 173,Consumer,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 120,6006.81,5,0,1605.23,Sneha,Second Class,UPI
+ORD0568,12-Jun-2025,Customer 194,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 499,2812.87,7,15,511.93,Anita,First Class,UPI
+ORD0569,08-Dec-2025,Customer 174,Consumer,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 729,3492.48,4,20,813.27,Anita,Second Class,Cash
+ORD0570,16-May-2025,Customer 25,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 687,8435.73,2,20,704.55,Vikram,Standard,UPI
+ORD0571,01-Sep-2025,Customer 219,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 455,2878.98,6,20,663.02,Priya,First Class,Debit Card
+ORD0572,21-Sep-2025,Customer 233,Home Office,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 881,2160.75,6,15,211.36,Sneha,Standard,UPI
+ORD0573,28-Aug-2025,Customer 138,Home Office,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 645,5853.06,3,5,1230.32,Sneha,Second Class,UPI
+ORD0574,03-Jun-2025,Customer 223,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 426,1647.89,8,5,381.67,Priya,First Class,Credit Card
+ORD0575,03-May-2025,Customer 59,Consumer,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 296,2713.18,3,20,241.56,Priya,Standard,Debit Card
+ORD0576,20-May-2025,Customer 70,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 364,4335.79,7,0,435.74,Anita,First Class,Credit Card
+ORD0577,12-Feb-2025,Customer 161,Home Office,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 405,7865.89,8,0,2083.64,Priya,Second Class,Debit Card
+ORD0578,20-Oct-2025,Customer 257,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 634,9442.99,7,5,982.17,Sneha,First Class,Debit Card
+ORD0579,27-Oct-2025,Customer 200,Home Office,Delhi,New Delhi,North,Furniture,Chair,Chair Model 861,7777.27,2,10,951.33,Rahul,Second Class,Credit Card
+ORD0580,29-Oct-2025,Customer 29,Corporate,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 646,9705.25,4,15,1330.53,Anita,First Class,UPI
+ORD0581,16-Mar-2025,Customer 186,Corporate,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 832,6890.84,8,10,1790.64,Anita,Second Class,UPI
+ORD0582,16-Jul-2025,Customer 159,Home Office,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 817,6968.69,1,5,754.33,Anita,First Class,UPI
+ORD0583,11-May-2025,Customer 155,Consumer,Telangana,Hyderabad,South,Furniture,Table,Table Model 942,277.09,7,15,73.95,Rahul,Second Class,Credit Card
+ORD0584,21-May-2025,Customer 42,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 582,8818.78,6,15,2048.86,Vikram,Second Class,Cash
+ORD0585,08-Oct-2025,Customer 168,Corporate,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 811,5162.08,5,10,749.63,Priya,Standard,Credit Card
+ORD0586,10-Jun-2025,Customer 295,Consumer,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 213,230.14,3,5,46.51,Rahul,Standard,Credit Card
+ORD0587,18-Dec-2025,Customer 168,Corporate,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 303,4624.6,6,5,509.49,Priya,Second Class,Debit Card
+ORD0588,28-Nov-2025,Customer 118,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 573,403.2,4,0,113.21,Rahul,Second Class,Credit Card
+ORD0589,08-Jul-2025,Customer 88,Home Office,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 220,6083.85,7,5,409.23,Priya,First Class,Cash
+ORD0590,17-May-2025,Customer 148,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 606,2399.94,2,5,222.32,Vikram,Standard,Cash
+ORD0591,29-Jul-2025,Customer 75,Consumer,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 397,7321.74,5,5,1095.21,Anita,Standard,Cash
+ORD0592,15-Jun-2025,Customer 204,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 317,1040.24,8,15,71.05,Vikram,First Class,Cash
+ORD0593,01-May-2025,Customer 242,Corporate,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 720,1133.74,2,0,71.46,Sneha,First Class,UPI
+ORD0594,09-Mar-2025,Customer 287,Consumer,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 694,3164.57,7,15,641.82,Rahul,Second Class,Credit Card
+ORD0595,10-Aug-2025,Customer 73,Corporate,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 219,1492.81,8,10,324.78,Anita,Standard,Credit Card
+ORD0596,15-May-2025,Customer 136,Home Office,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 420,9277.12,6,10,2464.91,Vikram,Standard,Debit Card
+ORD0597,04-Apr-2025,Customer 19,Corporate,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 366,721.58,8,5,42.31,Rahul,First Class,Cash
+ORD0598,10-Sep-2025,Customer 58,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 987,4526.89,1,20,684.92,Rahul,Standard,Debit Card
+ORD0599,16-Oct-2025,Customer 300,Consumer,Karnataka,Bangalore,South,Furniture,Table,Table Model 697,8382.55,3,20,1975.29,Priya,First Class,Credit Card
+ORD0600,15-Dec-2025,Customer 63,Corporate,Delhi,New Delhi,North,Furniture,Chair,Chair Model 482,6833.7,8,10,317.7,Sneha,Standard,Debit Card
+ORD0601,18-May-2025,Customer 3,Corporate,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 144,8340.85,8,15,1238.73,Sneha,Second Class,Debit Card
+ORD0602,25-May-2025,Customer 166,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 861,2271.4,3,0,568.73,Priya,First Class,Cash
+ORD0603,17-Apr-2025,Customer 84,Corporate,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 898,2552.79,3,15,146.27,Vikram,Second Class,Credit Card
+ORD0604,05-Nov-2025,Customer 68,Corporate,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 781,7411.71,7,10,1971.02,Priya,Second Class,Credit Card
+ORD0605,05-Aug-2025,Customer 189,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 290,2831.1,8,20,384.37,Vikram,First Class,Cash
+ORD0606,21-Mar-2025,Customer 254,Home Office,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 744,9738.06,6,5,2014.83,Sneha,Standard,Debit Card
+ORD0607,03-Jun-2025,Customer 128,Home Office,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 537,3143.85,8,5,679.32,Anita,First Class,UPI
+ORD0608,05-Dec-2025,Customer 292,Corporate,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 463,5204.39,2,15,305.09,Anita,First Class,UPI
+ORD0609,24-Jan-2025,Customer 43,Corporate,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 997,1959.61,8,5,501.13,Anita,Second Class,Cash
+ORD0610,10-Feb-2025,Customer 133,Home Office,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 208,3545.08,5,5,346.59,Vikram,First Class,UPI
+ORD0611,27-Jul-2025,Customer 250,Corporate,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 733,1883.01,1,15,282.53,Sneha,Second Class,Cash
+ORD0612,23-Dec-2025,Customer 97,Consumer,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 314,335.98,3,0,85.34,Vikram,First Class,Credit Card
+ORD0613,05-Aug-2025,Customer 12,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 270,1043.72,4,15,75.19,Rahul,First Class,Cash
+ORD0614,20-Jul-2025,Customer 27,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 108,5935.22,8,5,704.56,Priya,First Class,Cash
+ORD0615,30-Oct-2025,Customer 250,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 831,562.77,5,15,88.09,Priya,First Class,UPI
+ORD0616,01-Mar-2025,Customer 254,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 761,2824.92,2,15,726.81,Anita,Second Class,Cash
+ORD0617,23-Apr-2025,Customer 174,Home Office,Karnataka,Bangalore,South,Furniture,Table,Table Model 973,4798.56,4,15,446.39,Vikram,Standard,Debit Card
+ORD0618,24-Mar-2025,Customer 107,Corporate,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 807,8364.19,7,10,1998.98,Priya,First Class,Cash
+ORD0619,10-Sep-2025,Customer 156,Consumer,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 314,6136.34,3,0,1524.09,Sneha,Standard,UPI
+ORD0620,02-Feb-2025,Customer 173,Corporate,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 216,1912.2,3,20,72.65,Sneha,Standard,UPI
+ORD0621,13-Oct-2025,Customer 137,Consumer,Telangana,Hyderabad,South,Furniture,Table,Table Model 973,9937.9,5,10,2309.01,Sneha,First Class,UPI
+ORD0622,09-Nov-2025,Customer 53,Home Office,West Bengal,Kolkata,East,Furniture,Table,Table Model 142,9633.94,8,0,2829.15,Sneha,Standard,Credit Card
+ORD0623,17-Sep-2025,Customer 256,Home Office,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 991,1738.92,6,10,377.42,Priya,Standard,Debit Card
+ORD0624,04-Jan-2025,Customer 126,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 449,4503.26,4,15,1023.61,Anita,First Class,Credit Card
+ORD0625,29-Sep-2025,Customer 216,Consumer,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 241,3734.31,7,5,309.58,Vikram,Second Class,Cash
+ORD0626,06-Jan-2025,Customer 265,Consumer,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 186,9448.65,6,15,674.6,Anita,Second Class,Cash
+ORD0627,30-Jan-2025,Customer 267,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 529,7640.09,7,5,2067.62,Vikram,First Class,Debit Card
+ORD0628,09-Nov-2025,Customer 76,Home Office,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 513,277.44,6,10,73.54,Vikram,First Class,Credit Card
+ORD0629,04-Jun-2025,Customer 44,Consumer,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 650,7035.22,8,15,1610.01,Anita,Second Class,Credit Card
+ORD0630,24-Jun-2025,Customer 82,Consumer,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 128,1109.63,4,20,119.91,Sneha,First Class,Debit Card
+ORD0631,10-Jul-2025,Customer 133,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 619,9872.16,7,0,2300.18,Anita,Standard,UPI
+ORD0632,01-May-2025,Customer 298,Home Office,West Bengal,Kolkata,East,Furniture,Table,Table Model 831,5809.87,5,0,948.68,Sneha,First Class,Credit Card
+ORD0633,23-Feb-2025,Customer 168,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 696,7200.64,3,20,1543.66,Rahul,Second Class,Cash
+ORD0634,06-Aug-2025,Customer 67,Corporate,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 319,8318.69,7,0,607.78,Vikram,Standard,Debit Card
+ORD0635,05-Aug-2025,Customer 226,Home Office,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 601,8745.74,7,20,1353.03,Vikram,Standard,Credit Card
+ORD0636,02-Mar-2025,Customer 109,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 584,1467.97,8,20,360.85,Priya,First Class,Credit Card
+ORD0637,21-Jan-2025,Customer 268,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 220,1281.29,7,10,234.4,Anita,Second Class,Debit Card
+ORD0638,04-Aug-2025,Customer 25,Corporate,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 390,7953.8,1,5,1916.45,Rahul,Standard,Cash
+ORD0639,21-Oct-2025,Customer 159,Home Office,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 563,862.13,6,0,133.11,Anita,Second Class,Cash
+ORD0640,08-Dec-2025,Customer 230,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 987,5146.69,3,15,1160.17,Anita,Standard,Cash
+ORD0641,27-Nov-2025,Customer 46,Consumer,Delhi,New Delhi,North,Furniture,Table,Table Model 824,5501.75,6,15,1204.76,Priya,First Class,Debit Card
+ORD0642,28-Jan-2025,Customer 292,Home Office,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 293,2085.78,2,20,345.11,Vikram,First Class,UPI
+ORD0643,06-May-2025,Customer 297,Corporate,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 186,9631.29,3,10,2279.62,Sneha,First Class,Debit Card
+ORD0644,03-Apr-2025,Customer 213,Consumer,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 980,8647.35,8,0,1167.3,Sneha,Second Class,Cash
+ORD0645,11-May-2025,Customer 46,Consumer,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 414,5509.44,2,10,418.76,Vikram,First Class,Credit Card
+ORD0646,20-Feb-2025,Customer 164,Consumer,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 522,466.28,3,0,58.05,Anita,Second Class,Cash
+ORD0647,18-Sep-2025,Customer 259,Corporate,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 217,7570.91,4,20,674.74,Anita,Standard,Debit Card
+ORD0648,10-Jan-2025,Customer 138,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 700,4944.88,2,15,956.27,Priya,Standard,Credit Card
+ORD0649,14-Mar-2025,Customer 192,Home Office,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 272,1022.3,8,20,82.67,Rahul,First Class,Cash
+ORD0650,27-Mar-2025,Customer 1,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 593,8163.91,1,20,835.27,Anita,First Class,Debit Card
+ORD0651,24-Mar-2025,Customer 274,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 171,5934.56,4,20,595.4,Anita,Standard,Cash
+ORD0652,12-Jun-2025,Customer 176,Home Office,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 367,8807.14,5,5,1740.39,Vikram,Second Class,Credit Card
+ORD0653,21-Dec-2025,Customer 69,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 102,4706.03,4,20,527.61,Sneha,Second Class,UPI
+ORD0654,03-Oct-2025,Customer 42,Home Office,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 766,5646.75,7,15,1274.0,Priya,First Class,UPI
+ORD0655,03-Jul-2025,Customer 199,Consumer,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 959,3659.35,2,15,885.07,Priya,Standard,Cash
+ORD0656,15-Dec-2025,Customer 184,Consumer,Maharashtra,Mumbai,West,Furniture,Table,Table Model 192,2370.9,1,0,568.08,Sneha,First Class,Debit Card
+ORD0657,27-Dec-2025,Customer 108,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 300,9679.51,8,0,1163.37,Vikram,Standard,Debit Card
+ORD0658,05-Nov-2025,Customer 290,Consumer,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 166,5607.49,3,20,1110.53,Sneha,Standard,UPI
+ORD0659,14-Dec-2025,Customer 12,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 794,8833.83,4,10,777.05,Sneha,First Class,Debit Card
+ORD0660,15-Jun-2025,Customer 222,Corporate,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 380,9391.33,1,0,2474.29,Priya,First Class,Cash
+ORD0661,04-Aug-2025,Customer 273,Corporate,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 423,8861.26,1,5,502.8,Priya,Second Class,Credit Card
+ORD0662,05-Aug-2025,Customer 39,Consumer,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 301,9904.59,1,5,2867.62,Rahul,Second Class,Debit Card
+ORD0663,31-Oct-2025,Customer 172,Corporate,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 353,473.15,2,15,112.14,Priya,Second Class,Credit Card
+ORD0664,18-Feb-2025,Customer 229,Home Office,Maharashtra,Mumbai,West,Furniture,Table,Table Model 227,9446.77,4,20,1746.63,Priya,Standard,UPI
+ORD0665,15-Aug-2025,Customer 29,Corporate,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 725,7869.93,2,0,2201.84,Vikram,Standard,UPI
+ORD0666,13-Nov-2025,Customer 211,Consumer,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 985,3090.18,1,15,418.47,Sneha,First Class,UPI
+ORD0667,30-Nov-2025,Customer 14,Corporate,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 629,8823.39,7,20,488.11,Anita,First Class,Credit Card
+ORD0668,06-Mar-2025,Customer 261,Corporate,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 463,6010.29,2,5,1629.34,Vikram,Second Class,Cash
+ORD0669,20-Sep-2025,Customer 184,Corporate,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 697,792.81,1,10,147.57,Sneha,Standard,Credit Card
+ORD0670,03-Dec-2025,Customer 75,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 343,3052.43,6,0,547.67,Sneha,First Class,UPI
+ORD0671,24-Jun-2025,Customer 97,Home Office,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 587,6477.44,4,5,1563.11,Vikram,First Class,Debit Card
+ORD0672,22-Jan-2025,Customer 254,Consumer,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 103,4303.21,5,5,306.44,Rahul,First Class,Credit Card
+ORD0673,12-Jul-2025,Customer 106,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 288,4911.31,4,10,1187.64,Priya,Second Class,UPI
+ORD0674,27-Oct-2025,Customer 185,Consumer,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 130,1595.54,2,15,133.39,Rahul,Standard,Debit Card
+ORD0675,11-Apr-2025,Customer 12,Consumer,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 963,3530.21,3,20,322.98,Anita,Standard,UPI
+ORD0676,03-May-2025,Customer 190,Corporate,West Bengal,Kolkata,East,Furniture,Table,Table Model 776,3516.16,2,5,426.4,Rahul,First Class,Cash
+ORD0677,09-Apr-2025,Customer 273,Corporate,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 811,8850.69,3,5,2157.13,Anita,Second Class,Cash
+ORD0678,17-Jun-2025,Customer 127,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 744,8573.47,4,10,2035.32,Anita,Standard,Cash
+ORD0679,18-Sep-2025,Customer 199,Home Office,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 869,7951.77,8,20,367.52,Sneha,Second Class,Cash
+ORD0680,11-Sep-2025,Customer 243,Corporate,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 695,7182.37,6,20,1462.53,Vikram,First Class,UPI
+ORD0681,06-Aug-2025,Customer 194,Home Office,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 260,8659.05,8,15,776.27,Anita,Second Class,UPI
+ORD0682,27-Aug-2025,Customer 263,Home Office,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 444,5284.44,8,5,1009.28,Vikram,Second Class,Cash
+ORD0683,15-Aug-2025,Customer 120,Corporate,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 760,3306.8,8,15,136.17,Priya,Second Class,UPI
+ORD0684,06-Feb-2025,Customer 185,Consumer,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 659,7901.56,2,5,549.97,Rahul,Second Class,Credit Card
+ORD0685,06-Nov-2025,Customer 71,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 857,7503.07,5,10,657.72,Sneha,Second Class,UPI
+ORD0686,07-Jan-2025,Customer 242,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 624,9468.99,7,20,2077.98,Rahul,Second Class,Credit Card
+ORD0687,10-Oct-2025,Customer 240,Home Office,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 933,4849.49,4,20,857.15,Vikram,Second Class,UPI
+ORD0688,16-Jan-2025,Customer 192,Consumer,Maharashtra,Mumbai,West,Furniture,Table,Table Model 691,2253.93,7,15,559.51,Rahul,Second Class,UPI
+ORD0689,26-Jul-2025,Customer 276,Corporate,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 433,2409.81,6,15,497.48,Sneha,Standard,UPI
+ORD0690,02-Feb-2025,Customer 274,Corporate,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 292,9805.69,7,5,2766.9,Vikram,Standard,Debit Card
+ORD0691,01-Apr-2025,Customer 17,Home Office,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 717,1113.77,5,0,243.61,Vikram,Standard,Credit Card
+ORD0692,05-Feb-2025,Customer 233,Consumer,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 477,2217.74,5,10,454.4,Sneha,Standard,Credit Card
+ORD0693,02-Sep-2025,Customer 36,Corporate,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 986,9898.03,3,5,1772.87,Rahul,Standard,Credit Card
+ORD0694,28-Oct-2025,Customer 104,Home Office,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 833,1756.06,8,20,464.98,Vikram,Second Class,Credit Card
+ORD0695,27-Sep-2025,Customer 169,Home Office,Karnataka,Bangalore,South,Furniture,Table,Table Model 602,8280.91,2,20,1920.27,Vikram,Second Class,UPI
+ORD0696,31-Mar-2025,Customer 213,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 283,3598.46,8,10,495.77,Sneha,First Class,Cash
+ORD0697,23-Jan-2025,Customer 123,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 380,7045.52,3,0,1045.47,Sneha,Second Class,UPI
+ORD0698,11-Oct-2025,Customer 63,Corporate,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 178,9105.62,4,15,2577.78,Priya,First Class,Debit Card
+ORD0699,07-Feb-2025,Customer 237,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 451,2232.25,5,0,369.53,Vikram,Standard,Cash
+ORD0700,26-Aug-2025,Customer 249,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 169,7149.18,2,5,906.36,Priya,First Class,Credit Card
+ORD0701,10-Jan-2025,Customer 52,Consumer,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 401,8240.18,8,5,722.23,Priya,First Class,Cash
+ORD0702,02-Apr-2025,Customer 111,Home Office,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 135,6838.35,1,5,1061.07,Sneha,Standard,Cash
+ORD0703,03-Nov-2025,Customer 3,Consumer,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 890,4028.06,2,10,608.22,Vikram,Standard,Credit Card
+ORD0704,22-Jun-2025,Customer 99,Home Office,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 785,357.18,2,0,106.2,Priya,Standard,UPI
+ORD0705,17-Jun-2025,Customer 166,Home Office,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 741,631.32,3,20,35.94,Rahul,First Class,Credit Card
+ORD0706,30-Mar-2025,Customer 8,Corporate,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 769,2477.6,2,0,344.74,Anita,Standard,Cash
+ORD0707,08-Jul-2025,Customer 23,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 323,6648.02,2,10,1346.13,Vikram,Second Class,Cash
+ORD0708,20-Nov-2025,Customer 199,Home Office,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 889,2669.01,3,0,533.71,Rahul,Second Class,Credit Card
+ORD0709,27-Oct-2025,Customer 230,Corporate,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 623,861.63,8,0,174.16,Rahul,First Class,UPI
+ORD0710,14-Nov-2025,Customer 41,Consumer,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 240,3226.72,2,15,723.79,Anita,Second Class,Debit Card
+ORD0711,03-Nov-2025,Customer 228,Home Office,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 998,6491.98,4,5,1790.83,Anita,Standard,Debit Card
+ORD0712,28-Apr-2025,Customer 170,Corporate,Maharashtra,Mumbai,West,Technology,Laptop,Laptop Model 348,6550.85,7,10,1491.22,Rahul,First Class,UPI
+ORD0713,04-Apr-2025,Customer 227,Home Office,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 106,6159.02,4,15,1018.5,Priya,Second Class,UPI
+ORD0714,31-Oct-2025,Customer 282,Consumer,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 341,9395.09,3,5,638.3,Sneha,Standard,Cash
+ORD0715,07-Nov-2025,Customer 128,Corporate,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 392,7272.4,3,5,1098.16,Sneha,Second Class,Credit Card
+ORD0716,05-Aug-2025,Customer 259,Home Office,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 852,4102.8,6,5,667.44,Vikram,Standard,Cash
+ORD0717,20-Mar-2025,Customer 284,Home Office,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 279,7636.81,2,10,1441.8,Anita,Second Class,Cash
+ORD0718,11-Mar-2025,Customer 241,Consumer,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 258,5708.99,7,15,302.49,Rahul,Standard,UPI
+ORD0719,11-Jul-2025,Customer 197,Corporate,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 415,5016.25,6,15,1354.74,Sneha,Standard,Cash
+ORD0720,28-Jun-2025,Customer 261,Home Office,Karnataka,Bangalore,South,Furniture,Table,Table Model 600,2103.44,3,15,576.92,Anita,First Class,UPI
+ORD0721,05-Jul-2025,Customer 15,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 781,2575.06,4,0,721.96,Rahul,Second Class,Cash
+ORD0722,17-Feb-2025,Customer 197,Corporate,West Bengal,Kolkata,East,Furniture,Table,Table Model 823,6101.06,4,5,293.37,Sneha,Standard,Credit Card
+ORD0723,04-Dec-2025,Customer 196,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 415,6980.0,5,20,1898.01,Vikram,First Class,UPI
+ORD0724,23-Jul-2025,Customer 158,Consumer,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 272,8179.43,6,10,1858.22,Vikram,Standard,UPI
+ORD0725,11-Jul-2025,Customer 96,Home Office,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 237,6614.31,7,15,513.66,Rahul,Second Class,Credit Card
+ORD0726,09-Apr-2025,Customer 133,Corporate,Telangana,Hyderabad,South,Furniture,Table,Table Model 551,2019.25,4,0,479.53,Sneha,Standard,Credit Card
+ORD0727,27-Oct-2025,Customer 121,Corporate,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 596,1421.88,7,0,192.72,Priya,Standard,UPI
+ORD0728,12-Jul-2025,Customer 267,Corporate,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 597,1149.05,1,20,261.92,Vikram,Second Class,Cash
+ORD0729,07-Dec-2025,Customer 205,Corporate,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 725,9994.56,6,5,2800.95,Priya,Second Class,Debit Card
+ORD0730,04-Mar-2025,Customer 272,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 816,7307.16,7,5,375.73,Rahul,Second Class,Cash
+ORD0731,23-Nov-2025,Customer 165,Consumer,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 748,5246.16,8,5,240.18,Anita,Standard,Debit Card
+ORD0732,28-Jun-2025,Customer 220,Corporate,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 774,4121.62,8,20,941.75,Priya,First Class,Cash
+ORD0733,16-Sep-2025,Customer 17,Consumer,Maharashtra,Mumbai,West,Technology,Laptop,Laptop Model 609,8724.62,3,20,1973.64,Priya,Second Class,Cash
+ORD0734,29-Mar-2025,Customer 46,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 545,6693.89,8,5,708.47,Priya,Standard,Debit Card
+ORD0735,01-Oct-2025,Customer 252,Consumer,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 914,6726.14,5,0,1455.33,Anita,Standard,UPI
+ORD0736,12-Aug-2025,Customer 120,Consumer,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 365,6608.41,7,20,1794.59,Priya,Second Class,UPI
+ORD0737,07-Mar-2025,Customer 161,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 690,7497.25,4,0,1448.54,Priya,Second Class,UPI
+ORD0738,14-Dec-2025,Customer 65,Home Office,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 779,9802.53,7,10,2282.23,Sneha,First Class,Credit Card
+ORD0739,13-Sep-2025,Customer 234,Consumer,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 715,3296.08,8,10,821.73,Anita,Standard,UPI
+ORD0740,21-Apr-2025,Customer 254,Corporate,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 821,2879.83,2,20,430.74,Vikram,Standard,Debit Card
+ORD0741,02-Apr-2025,Customer 250,Home Office,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 501,7063.99,4,0,1983.49,Anita,First Class,Credit Card
+ORD0742,20-Jul-2025,Customer 201,Consumer,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 640,4339.89,6,15,1226.36,Anita,Second Class,Credit Card
+ORD0743,28-Jan-2025,Customer 156,Corporate,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 770,1482.83,2,20,365.46,Rahul,First Class,Credit Card
+ORD0744,11-Apr-2025,Customer 5,Corporate,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 843,8992.74,5,5,895.08,Sneha,Standard,Credit Card
+ORD0745,31-Aug-2025,Customer 92,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 220,9274.66,3,0,1288.21,Sneha,First Class,Debit Card
+ORD0746,08-Sep-2025,Customer 155,Home Office,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 710,2601.01,7,0,286.67,Rahul,First Class,Cash
+ORD0747,01-Dec-2025,Customer 228,Corporate,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 111,7821.76,2,15,811.93,Priya,Standard,UPI
+ORD0748,03-Sep-2025,Customer 141,Home Office,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 863,425.66,4,20,117.84,Priya,First Class,Credit Card
+ORD0749,02-Feb-2025,Customer 276,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 515,3123.96,7,5,218.24,Priya,Second Class,Cash
+ORD0750,02-Mar-2025,Customer 93,Home Office,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 811,7584.38,2,5,2172.32,Rahul,Standard,Cash
+ORD0751,12-May-2025,Customer 18,Consumer,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 227,5835.79,3,5,390.74,Sneha,Second Class,Debit Card
+ORD0752,23-Sep-2025,Customer 151,Home Office,Telangana,Hyderabad,South,Furniture,Table,Table Model 646,2633.7,1,0,754.7,Vikram,Standard,Cash
+ORD0753,20-Feb-2025,Customer 23,Consumer,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 137,6140.49,6,20,506.34,Rahul,Standard,Debit Card
+ORD0754,15-Nov-2025,Customer 217,Consumer,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 663,5999.47,4,10,432.7,Anita,Second Class,Cash
+ORD0755,22-Dec-2025,Customer 74,Home Office,West Bengal,Kolkata,East,Furniture,Table,Table Model 308,1015.89,8,10,212.45,Priya,First Class,Debit Card
+ORD0756,19-Sep-2025,Customer 84,Corporate,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 941,7201.56,4,20,1399.48,Rahul,Second Class,Cash
+ORD0757,17-Dec-2025,Customer 281,Corporate,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 167,959.74,4,0,175.51,Anita,First Class,UPI
+ORD0758,20-Feb-2025,Customer 194,Consumer,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 487,8714.78,3,5,988.36,Priya,Standard,Credit Card
+ORD0759,25-May-2025,Customer 283,Corporate,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 722,1136.3,8,10,244.43,Priya,Standard,Credit Card
+ORD0760,26-Jul-2025,Customer 245,Home Office,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 230,8099.63,6,20,1360.07,Anita,Standard,Credit Card
+ORD0761,24-Nov-2025,Customer 190,Home Office,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 896,5762.1,7,10,306.64,Rahul,First Class,Cash
+ORD0762,22-May-2025,Customer 220,Home Office,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 835,9865.21,8,15,1583.93,Rahul,Second Class,UPI
+ORD0763,17-Feb-2025,Customer 85,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 158,6419.83,2,0,1492.54,Priya,First Class,Debit Card
+ORD0764,21-Sep-2025,Customer 273,Home Office,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 227,6834.92,7,5,1127.17,Vikram,Standard,Credit Card
+ORD0765,05-Dec-2025,Customer 271,Home Office,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 723,7085.4,7,10,716.03,Priya,First Class,Cash
+ORD0766,21-Sep-2025,Customer 181,Consumer,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 532,1913.18,4,10,478.01,Vikram,Second Class,Credit Card
+ORD0767,05-Sep-2025,Customer 151,Corporate,Maharashtra,Mumbai,West,Furniture,Table,Table Model 318,8350.92,4,0,1023.12,Priya,First Class,Cash
+ORD0768,30-Jan-2025,Customer 183,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 730,9367.06,1,20,2267.65,Vikram,Second Class,Debit Card
+ORD0769,05-Jan-2025,Customer 52,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 603,8923.92,6,5,1298.58,Rahul,Standard,Credit Card
+ORD0770,22-Jul-2025,Customer 192,Corporate,Delhi,New Delhi,North,Furniture,Table,Table Model 473,1725.18,1,10,166.52,Vikram,Standard,Debit Card
+ORD0771,03-Jan-2025,Customer 184,Home Office,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 303,1785.98,8,10,405.01,Priya,Standard,Debit Card
+ORD0772,12-Apr-2025,Customer 246,Home Office,Karnataka,Bangalore,South,Furniture,Table,Table Model 372,7490.46,7,0,674.73,Priya,Second Class,Cash
+ORD0773,19-Jul-2025,Customer 68,Consumer,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 210,3383.9,3,15,543.0,Priya,Standard,Credit Card
+ORD0774,02-Nov-2025,Customer 5,Corporate,Maharashtra,Mumbai,West,Technology,Laptop,Laptop Model 591,709.99,4,10,104.66,Anita,Second Class,Cash
+ORD0775,28-Feb-2025,Customer 135,Home Office,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 353,7346.64,3,5,788.78,Vikram,Standard,Cash
+ORD0776,18-Mar-2025,Customer 118,Consumer,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 235,2048.96,3,20,383.62,Vikram,Standard,Debit Card
+ORD0777,14-Jul-2025,Customer 209,Home Office,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 413,6241.38,1,0,1660.75,Rahul,Standard,Debit Card
+ORD0778,06-Jul-2025,Customer 144,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 828,6509.96,7,10,439.51,Vikram,Standard,Debit Card
+ORD0779,30-Aug-2025,Customer 144,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 203,710.88,1,10,66.11,Vikram,Standard,Debit Card
+ORD0780,08-Mar-2025,Customer 170,Corporate,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 859,1292.98,5,0,285.41,Anita,First Class,Debit Card
+ORD0781,08-Mar-2025,Customer 62,Consumer,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 700,5926.41,4,0,1610.79,Rahul,Standard,Cash
+ORD0782,14-Apr-2025,Customer 274,Home Office,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 257,3154.47,6,15,890.86,Priya,Standard,Credit Card
+ORD0783,07-Jul-2025,Customer 230,Home Office,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 834,8937.55,5,20,2446.94,Priya,Second Class,UPI
+ORD0784,08-Mar-2025,Customer 149,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 679,1835.96,1,10,393.22,Priya,First Class,Credit Card
+ORD0785,19-Jul-2025,Customer 206,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 378,1822.08,2,20,229.65,Rahul,Standard,UPI
+ORD0786,29-Dec-2025,Customer 269,Corporate,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 410,8815.72,1,20,1268.23,Rahul,Second Class,Debit Card
+ORD0787,24-Nov-2025,Customer 76,Corporate,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 236,647.0,4,5,76.32,Anita,Standard,Credit Card
+ORD0788,16-Jun-2025,Customer 43,Home Office,Tamil Nadu,Chennai,South,Technology,Laptop,Laptop Model 662,6556.73,1,20,1790.35,Anita,First Class,Credit Card
+ORD0789,23-Apr-2025,Customer 144,Consumer,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 362,9855.56,6,0,2522.86,Priya,First Class,UPI
+ORD0790,21-Nov-2025,Customer 283,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 936,9467.43,7,10,2437.92,Vikram,Standard,Debit Card
+ORD0791,11-Aug-2025,Customer 189,Consumer,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 590,1725.29,7,5,392.42,Priya,Second Class,Credit Card
+ORD0792,11-Jan-2025,Customer 159,Consumer,Delhi,New Delhi,North,Furniture,Chair,Chair Model 281,5782.65,4,5,1196.38,Vikram,First Class,Credit Card
+ORD0793,27-Sep-2025,Customer 71,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 868,2603.49,7,15,156.36,Priya,First Class,UPI
+ORD0794,12-Feb-2025,Customer 138,Consumer,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 742,8300.31,2,0,689.3,Sneha,Standard,UPI
+ORD0795,03-Sep-2025,Customer 289,Corporate,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 935,8556.66,6,0,860.63,Rahul,Second Class,Debit Card
+ORD0796,05-Mar-2025,Customer 11,Consumer,Delhi,New Delhi,North,Furniture,Chair,Chair Model 205,5526.56,1,10,1088.02,Sneha,Second Class,UPI
+ORD0797,17-Jul-2025,Customer 76,Corporate,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 771,9139.24,1,0,974.87,Anita,Standard,Cash
+ORD0798,25-May-2025,Customer 183,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 730,1861.68,8,0,197.58,Anita,Standard,Debit Card
+ORD0799,03-Apr-2025,Customer 218,Consumer,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 783,1945.06,3,20,221.17,Anita,First Class,Debit Card
+ORD0800,31-Dec-2025,Customer 40,Consumer,Maharashtra,Mumbai,West,Furniture,Table,Table Model 982,6684.97,8,10,1622.31,Rahul,First Class,Credit Card
+ORD0801,27-Feb-2025,Customer 296,Corporate,Maharashtra,Mumbai,West,Furniture,Table,Table Model 844,7269.17,8,15,1734.88,Anita,Standard,UPI
+ORD0802,22-Dec-2025,Customer 212,Home Office,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 912,3655.57,7,15,515.28,Anita,Standard,Credit Card
+ORD0803,28-Apr-2025,Customer 197,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 694,5479.72,8,15,921.24,Vikram,First Class,Credit Card
+ORD0804,31-Aug-2025,Customer 69,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 161,228.09,6,0,32.07,Anita,Second Class,Credit Card
+ORD0805,12-Mar-2025,Customer 61,Home Office,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 820,2576.47,7,5,151.93,Rahul,Second Class,UPI
+ORD0806,01-Nov-2025,Customer 81,Consumer,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 250,7073.74,1,20,342.67,Anita,Standard,UPI
+ORD0807,13-Mar-2025,Customer 271,Home Office,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 406,1667.23,7,5,270.83,Vikram,Second Class,Debit Card
+ORD0808,25-Nov-2025,Customer 17,Home Office,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 869,3010.34,1,5,180.62,Rahul,First Class,Credit Card
+ORD0809,14-Sep-2025,Customer 157,Home Office,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 332,5630.73,8,10,1519.1,Vikram,Standard,Debit Card
+ORD0810,23-Apr-2025,Customer 201,Consumer,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 942,7482.72,3,15,1419.93,Sneha,First Class,UPI
+ORD0811,26-Mar-2025,Customer 28,Corporate,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 762,6596.46,6,15,1595.11,Vikram,Standard,Debit Card
+ORD0812,25-May-2025,Customer 84,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 209,6111.26,6,10,287.3,Priya,Standard,UPI
+ORD0813,13-Feb-2025,Customer 292,Home Office,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 145,6456.21,4,0,710.72,Sneha,Second Class,UPI
+ORD0814,23-Jul-2025,Customer 257,Consumer,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 422,283.09,5,10,64.52,Vikram,First Class,Debit Card
+ORD0815,18-Mar-2025,Customer 13,Home Office,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 915,3446.92,2,20,190.44,Vikram,Second Class,UPI
+ORD0816,29-Apr-2025,Customer 111,Home Office,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 769,971.78,8,0,280.07,Rahul,First Class,Credit Card
+ORD0817,04-Jul-2025,Customer 221,Consumer,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 829,4585.31,6,5,594.97,Vikram,Standard,Credit Card
+ORD0818,08-Jan-2025,Customer 74,Corporate,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 660,5755.63,3,15,341.61,Priya,Second Class,UPI
+ORD0819,30-Jun-2025,Customer 46,Consumer,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 283,1782.43,5,10,328.2,Vikram,Second Class,Cash
+ORD0820,06-Jul-2025,Customer 147,Corporate,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 518,9410.33,3,20,1430.98,Sneha,First Class,Credit Card
+ORD0821,15-May-2025,Customer 22,Home Office,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 759,3862.09,6,15,623.67,Priya,First Class,Credit Card
+ORD0822,19-Oct-2025,Customer 205,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 328,8559.99,3,10,1146.66,Vikram,Second Class,UPI
+ORD0823,23-Jul-2025,Customer 222,Consumer,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 511,1269.37,8,5,289.35,Anita,Standard,Debit Card
+ORD0824,21-Aug-2025,Customer 20,Home Office,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 259,7082.45,4,15,450.31,Vikram,Standard,Credit Card
+ORD0825,31-Aug-2025,Customer 110,Consumer,Maharashtra,Mumbai,West,Technology,Laptop,Laptop Model 316,811.52,7,10,192.65,Priya,First Class,Cash
+ORD0826,11-Feb-2025,Customer 153,Home Office,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 562,1019.19,3,0,120.75,Vikram,First Class,Credit Card
+ORD0827,02-Jun-2025,Customer 85,Consumer,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 457,1105.92,1,15,133.27,Vikram,Second Class,Cash
+ORD0828,06-Jan-2025,Customer 288,Home Office,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 303,3675.99,7,20,467.9,Priya,First Class,Credit Card
+ORD0829,13-Sep-2025,Customer 163,Consumer,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 911,339.03,6,15,91.01,Vikram,Second Class,UPI
+ORD0830,22-Apr-2025,Customer 97,Corporate,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 813,6461.38,8,20,351.25,Sneha,Standard,Cash
+ORD0831,09-Jul-2025,Customer 187,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 409,9723.1,4,20,2613.34,Anita,First Class,UPI
+ORD0832,05-Oct-2025,Customer 219,Home Office,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 883,4257.73,8,10,545.21,Anita,Standard,Credit Card
+ORD0833,15-Jul-2025,Customer 146,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 805,5616.99,3,5,1014.94,Vikram,First Class,Debit Card
+ORD0834,09-Jan-2025,Customer 211,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 608,8098.21,2,0,586.39,Sneha,First Class,UPI
+ORD0835,21-Aug-2025,Customer 283,Corporate,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 217,6743.56,1,15,593.22,Rahul,Second Class,UPI
+ORD0836,17-Sep-2025,Customer 146,Corporate,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 774,274.53,7,10,64.67,Anita,Second Class,Cash
+ORD0837,11-Jul-2025,Customer 266,Home Office,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 714,520.21,7,0,45.96,Anita,Second Class,Credit Card
+ORD0838,23-Oct-2025,Customer 220,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 751,2088.07,7,15,505.6,Vikram,First Class,Credit Card
+ORD0839,06-Mar-2025,Customer 259,Consumer,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 746,4486.54,3,0,1020.72,Sneha,Second Class,Debit Card
+ORD0840,18-Nov-2025,Customer 79,Consumer,Telangana,Hyderabad,South,Furniture,Table,Table Model 732,1113.89,4,0,177.5,Sneha,Standard,Cash
+ORD0841,01-Dec-2025,Customer 114,Corporate,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 298,9837.46,3,10,852.31,Sneha,Standard,Cash
+ORD0842,23-Nov-2025,Customer 297,Consumer,Maharashtra,Mumbai,West,Technology,Laptop,Laptop Model 213,1013.04,5,5,204.49,Vikram,First Class,UPI
+ORD0843,05-Jul-2025,Customer 107,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 203,8967.13,5,0,621.83,Vikram,Standard,Cash
+ORD0844,10-Jun-2025,Customer 231,Consumer,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 284,2260.9,2,15,291.23,Anita,Standard,Credit Card
+ORD0845,05-Sep-2025,Customer 280,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 262,1348.63,1,10,388.99,Sneha,First Class,Debit Card
+ORD0846,20-Mar-2025,Customer 111,Corporate,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 217,5452.35,1,20,861.12,Rahul,Standard,Debit Card
+ORD0847,17-Feb-2025,Customer 179,Home Office,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 664,2822.39,3,15,239.37,Anita,Second Class,Cash
+ORD0848,24-May-2025,Customer 202,Consumer,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 697,2650.91,4,5,574.62,Sneha,Second Class,Credit Card
+ORD0849,20-May-2025,Customer 164,Home Office,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 210,8852.0,7,15,1629.5,Sneha,Second Class,Cash
+ORD0850,18-Jan-2025,Customer 262,Corporate,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 700,8999.37,6,0,1461.06,Vikram,Second Class,Debit Card
+ORD0851,03-Jul-2025,Customer 126,Consumer,Delhi,New Delhi,North,Furniture,Chair,Chair Model 320,8128.6,3,15,1891.72,Anita,Second Class,Credit Card
+ORD0852,18-Oct-2025,Customer 165,Consumer,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 675,6945.27,6,10,648.99,Priya,Second Class,Debit Card
+ORD0853,10-Dec-2025,Customer 39,Home Office,Telangana,Hyderabad,South,Furniture,Bookcase,Bookcase Model 761,1208.62,4,10,264.77,Vikram,First Class,Cash
+ORD0854,21-May-2025,Customer 216,Consumer,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 227,686.67,4,15,109.64,Vikram,Standard,Debit Card
+ORD0855,25-Aug-2025,Customer 146,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 961,2993.36,1,20,829.13,Vikram,Standard,UPI
+ORD0856,21-May-2025,Customer 163,Corporate,Maharashtra,Mumbai,West,Technology,Laptop,Laptop Model 509,4804.95,2,15,1036.97,Priya,First Class,Debit Card
+ORD0857,25-Nov-2025,Customer 63,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 732,3124.75,7,15,494.75,Priya,Standard,Credit Card
+ORD0858,15-Feb-2025,Customer 98,Home Office,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 931,9936.7,2,15,910.06,Anita,First Class,UPI
+ORD0859,18-Jun-2025,Customer 195,Corporate,West Bengal,Kolkata,East,Furniture,Table,Table Model 815,1285.88,1,10,75.56,Rahul,Standard,Cash
+ORD0860,09-Dec-2025,Customer 63,Home Office,Karnataka,Bangalore,South,Furniture,Table,Table Model 640,7579.74,3,15,1472.18,Rahul,First Class,Cash
+ORD0861,16-May-2025,Customer 152,Home Office,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 184,7771.91,6,15,710.8,Anita,First Class,Credit Card
+ORD0862,31-Jan-2025,Customer 109,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 786,7010.66,4,0,2053.71,Rahul,Second Class,Cash
+ORD0863,21-Sep-2025,Customer 161,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 825,2244.88,6,20,494.77,Vikram,First Class,Credit Card
+ORD0864,14-Nov-2025,Customer 263,Consumer,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 898,9183.63,4,15,2560.09,Vikram,Standard,UPI
+ORD0865,17-Mar-2025,Customer 237,Consumer,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 862,9524.65,5,20,1829.64,Priya,Standard,UPI
+ORD0866,16-May-2025,Customer 61,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 186,4867.16,1,20,696.78,Anita,Second Class,Credit Card
+ORD0867,09-Jul-2025,Customer 51,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 764,5177.68,7,0,830.16,Vikram,First Class,Cash
+ORD0868,10-Sep-2025,Customer 266,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 211,1931.12,7,10,332.91,Priya,First Class,Credit Card
+ORD0869,03-Feb-2025,Customer 273,Consumer,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 382,8971.57,1,20,866.16,Rahul,First Class,Cash
+ORD0870,29-Mar-2025,Customer 105,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 752,7392.46,4,10,1210.83,Anita,First Class,Debit Card
+ORD0871,06-Jun-2025,Customer 123,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 422,5131.75,3,20,765.6,Priya,Standard,Credit Card
+ORD0872,01-Apr-2025,Customer 136,Consumer,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 274,6727.11,1,15,797.25,Priya,First Class,Debit Card
+ORD0873,09-Jan-2025,Customer 291,Home Office,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 397,8757.54,8,15,546.0,Rahul,First Class,Credit Card
+ORD0874,29-Jun-2025,Customer 280,Corporate,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 779,8078.15,5,10,1237.2,Vikram,Second Class,Debit Card
+ORD0875,02-Nov-2025,Customer 248,Consumer,Delhi,New Delhi,North,Furniture,Table,Table Model 376,7159.54,5,20,1601.1,Sneha,First Class,UPI
+ORD0876,23-Dec-2025,Customer 221,Corporate,Tamil Nadu,Chennai,South,Office Supplies,Paper,Paper Model 311,3700.51,3,0,411.1,Priya,Standard,Cash
+ORD0877,14-Dec-2025,Customer 179,Corporate,West Bengal,Kolkata,East,Furniture,Table,Table Model 500,9875.85,8,20,728.23,Sneha,Second Class,Debit Card
+ORD0878,21-Aug-2025,Customer 291,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 395,8374.88,6,0,1326.29,Priya,Standard,Cash
+ORD0879,07-Dec-2025,Customer 84,Corporate,West Bengal,Kolkata,East,Furniture,Table,Table Model 598,5327.22,3,10,1043.86,Anita,Standard,Debit Card
+ORD0880,08-Sep-2025,Customer 157,Consumer,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 540,2973.57,4,20,180.97,Anita,First Class,UPI
+ORD0881,15-Oct-2025,Customer 80,Consumer,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 830,8811.48,6,20,1729.97,Anita,Standard,Credit Card
+ORD0882,08-May-2025,Customer 198,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 508,2344.81,5,15,628.96,Priya,Second Class,Debit Card
+ORD0883,13-Mar-2025,Customer 103,Corporate,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 238,6853.45,7,10,1652.33,Vikram,First Class,Credit Card
+ORD0884,12-Jul-2025,Customer 224,Consumer,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 241,5753.32,5,15,986.45,Sneha,Second Class,Debit Card
+ORD0885,30-Jul-2025,Customer 237,Consumer,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 672,4790.11,6,15,726.36,Priya,Second Class,UPI
+ORD0886,06-Oct-2025,Customer 290,Corporate,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 154,5887.16,4,10,422.81,Vikram,Standard,Cash
+ORD0887,29-Nov-2025,Customer 55,Corporate,West Bengal,Kolkata,East,Furniture,Table,Table Model 708,8424.14,8,0,536.39,Priya,Second Class,Cash
+ORD0888,28-Jan-2025,Customer 105,Home Office,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 247,7456.63,2,20,1601.99,Sneha,First Class,Cash
+ORD0889,04-Jan-2025,Customer 249,Home Office,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 804,3148.74,3,10,692.05,Rahul,Standard,UPI
+ORD0890,31-Aug-2025,Customer 13,Home Office,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 554,5294.26,2,5,508.64,Vikram,Standard,UPI
+ORD0891,10-Nov-2025,Customer 225,Home Office,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 731,8238.66,3,20,783.23,Priya,Second Class,Credit Card
+ORD0892,25-Dec-2025,Customer 280,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 587,8221.79,3,5,721.0,Vikram,Second Class,Debit Card
+ORD0893,24-Dec-2025,Customer 55,Corporate,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 526,3799.93,8,10,523.62,Vikram,Standard,UPI
+ORD0894,30-Nov-2025,Customer 228,Consumer,Maharashtra,Mumbai,West,Office Supplies,Paper,Paper Model 463,307.99,7,10,14.94,Rahul,Second Class,Cash
+ORD0895,28-Dec-2025,Customer 269,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 625,5106.26,6,20,422.26,Priya,Standard,Credit Card
+ORD0896,04-Dec-2025,Customer 156,Corporate,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 169,4702.92,6,5,538.88,Vikram,Second Class,Cash
+ORD0897,25-Oct-2025,Customer 179,Home Office,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 732,1468.34,5,10,274.89,Vikram,Standard,UPI
+ORD0898,14-Dec-2025,Customer 244,Corporate,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 878,1146.1,4,0,200.41,Rahul,First Class,Credit Card
+ORD0899,01-Feb-2025,Customer 129,Consumer,Karnataka,Bangalore,South,Furniture,Bookcase,Bookcase Model 138,7606.98,7,15,2020.37,Priya,Second Class,Debit Card
+ORD0900,23-Nov-2025,Customer 294,Home Office,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 304,3347.36,3,15,433.17,Rahul,Second Class,Cash
+ORD0901,28-Sep-2025,Customer 99,Consumer,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 696,2171.69,4,5,333.39,Priya,First Class,UPI
+ORD0902,06-Feb-2025,Customer 175,Consumer,Tamil Nadu,Chennai,South,Furniture,Chair,Chair Model 798,3723.7,1,15,659.37,Sneha,Second Class,Credit Card
+ORD0903,04-Feb-2025,Customer 225,Corporate,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 740,3693.55,6,20,898.85,Vikram,Standard,UPI
+ORD0904,04-Oct-2025,Customer 170,Consumer,Tamil Nadu,Chennai,South,Technology,Monitor,Monitor Model 329,1355.69,2,5,78.45,Anita,Second Class,Cash
+ORD0905,04-May-2025,Customer 266,Home Office,West Bengal,Kolkata,East,Office Supplies,Paper,Paper Model 612,9687.53,3,0,1778.69,Anita,Second Class,UPI
+ORD0906,17-Jan-2025,Customer 174,Corporate,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 367,9381.88,8,10,1907.41,Rahul,Second Class,UPI
+ORD0907,07-Feb-2025,Customer 289,Home Office,Tamil Nadu,Chennai,South,Furniture,Bookcase,Bookcase Model 819,9256.91,6,0,1008.12,Priya,Second Class,UPI
+ORD0908,19-May-2025,Customer 22,Consumer,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 136,8897.68,2,15,2417.06,Vikram,First Class,Credit Card
+ORD0909,29-Jan-2025,Customer 14,Consumer,West Bengal,Kolkata,East,Office Supplies,Pen,Pen Model 647,3173.5,8,5,159.82,Sneha,Second Class,UPI
+ORD0910,07-Aug-2025,Customer 282,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 218,7703.68,7,5,1174.27,Vikram,Standard,Debit Card
+ORD0911,29-Oct-2025,Customer 6,Consumer,Maharashtra,Mumbai,West,Furniture,Table,Table Model 522,9197.07,7,5,947.38,Sneha,First Class,UPI
+ORD0912,25-May-2025,Customer 23,Corporate,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 458,950.79,1,5,147.03,Sneha,First Class,Credit Card
+ORD0913,09-Feb-2025,Customer 129,Home Office,Maharashtra,Mumbai,West,Furniture,Bookcase,Bookcase Model 310,4891.27,7,0,1047.45,Vikram,First Class,Debit Card
+ORD0914,01-Dec-2025,Customer 126,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 373,9425.98,5,20,972.49,Anita,First Class,UPI
+ORD0915,24-Sep-2025,Customer 119,Corporate,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 859,2941.88,8,5,803.17,Sneha,Standard,UPI
+ORD0916,21-Aug-2025,Customer 59,Consumer,Maharashtra,Mumbai,West,Technology,Laptop,Laptop Model 610,9783.52,1,15,1932.02,Priya,Second Class,Debit Card
+ORD0917,10-Jan-2025,Customer 196,Corporate,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 554,785.26,2,20,98.93,Priya,Standard,Credit Card
+ORD0918,28-Jun-2025,Customer 14,Home Office,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 872,5418.42,7,10,259.14,Anita,Second Class,Credit Card
+ORD0919,11-Oct-2025,Customer 199,Home Office,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 794,8684.27,7,0,2187.13,Anita,First Class,Cash
+ORD0920,02-May-2025,Customer 68,Consumer,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 387,1792.98,5,15,272.23,Anita,Standard,Credit Card
+ORD0921,04-Dec-2025,Customer 129,Home Office,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 929,578.34,7,10,75.43,Sneha,Standard,UPI
+ORD0922,09-Jan-2025,Customer 226,Consumer,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 577,8392.8,6,5,1308.88,Priya,Second Class,Cash
+ORD0923,09-Nov-2025,Customer 283,Corporate,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 165,774.13,7,0,92.21,Vikram,Standard,Debit Card
+ORD0924,13-Nov-2025,Customer 26,Consumer,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 217,2428.71,3,5,198.49,Priya,Standard,Cash
+ORD0925,09-Jan-2025,Customer 181,Home Office,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 835,795.97,4,10,225.91,Priya,First Class,Credit Card
+ORD0926,16-Jun-2025,Customer 293,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 949,1309.19,8,0,143.02,Vikram,Standard,Cash
+ORD0927,28-Jul-2025,Customer 192,Corporate,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 401,6148.27,6,10,760.83,Sneha,Standard,Credit Card
+ORD0928,19-Apr-2025,Customer 161,Home Office,Maharashtra,Mumbai,West,Furniture,Table,Table Model 832,9136.35,3,0,699.46,Sneha,First Class,Debit Card
+ORD0929,29-Nov-2025,Customer 41,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 329,6639.18,1,5,931.29,Sneha,First Class,Cash
+ORD0930,12-Jun-2025,Customer 138,Consumer,Telangana,Hyderabad,South,Technology,Laptop,Laptop Model 956,6149.6,1,20,984.45,Sneha,Second Class,Credit Card
+ORD0931,16-Aug-2025,Customer 210,Corporate,Maharashtra,Mumbai,West,Furniture,Table,Table Model 181,4667.05,4,0,1042.0,Anita,First Class,UPI
+ORD0932,06-Mar-2025,Customer 276,Consumer,Maharashtra,Mumbai,West,Technology,Monitor,Monitor Model 895,4599.89,4,15,425.22,Vikram,First Class,Credit Card
+ORD0933,16-Sep-2025,Customer 76,Home Office,Telangana,Hyderabad,South,Office Supplies,Pen,Pen Model 606,3275.67,6,0,498.31,Rahul,Standard,Cash
+ORD0934,29-Aug-2025,Customer 52,Consumer,Karnataka,Bangalore,South,Furniture,Chair,Chair Model 990,2781.09,7,20,578.04,Priya,Second Class,UPI
+ORD0935,05-Aug-2025,Customer 182,Consumer,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 511,5245.99,3,20,1362.15,Sneha,Standard,Debit Card
+ORD0936,01-Jul-2025,Customer 230,Corporate,Karnataka,Bangalore,South,Office Supplies,Pen,Pen Model 745,9942.51,2,0,680.45,Vikram,First Class,Cash
+ORD0937,18-Sep-2025,Customer 43,Consumer,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 107,7387.74,3,20,1914.06,Sneha,First Class,Debit Card
+ORD0938,29-Oct-2025,Customer 144,Consumer,West Bengal,Kolkata,East,Technology,Monitor,Monitor Model 337,3340.28,7,5,575.09,Anita,Second Class,Debit Card
+ORD0939,02-Apr-2025,Customer 74,Consumer,Karnataka,Bangalore,South,Technology,Keyboard,Keyboard Model 933,2995.52,7,15,343.42,Rahul,Second Class,Debit Card
+ORD0940,21-May-2025,Customer 250,Corporate,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 329,3603.99,2,5,268.99,Rahul,Second Class,Debit Card
+ORD0941,18-Sep-2025,Customer 87,Consumer,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 712,1581.83,5,5,289.54,Priya,First Class,Credit Card
+ORD0942,16-Aug-2025,Customer 267,Consumer,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 950,2190.78,6,20,299.32,Vikram,Second Class,UPI
+ORD0943,12-Mar-2025,Customer 143,Home Office,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 784,8911.02,8,15,897.91,Priya,Second Class,UPI
+ORD0944,21-Aug-2025,Customer 263,Home Office,West Bengal,Kolkata,East,Furniture,Bookcase,Bookcase Model 895,3405.73,2,20,387.69,Priya,First Class,Debit Card
+ORD0945,17-Nov-2025,Customer 19,Home Office,Karnataka,Bangalore,South,Office Supplies,Paper,Paper Model 742,2065.91,6,20,403.44,Priya,Standard,Credit Card
+ORD0946,06-Apr-2025,Customer 255,Corporate,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 234,2799.8,4,5,465.12,Rahul,First Class,UPI
+ORD0947,09-Nov-2025,Customer 107,Home Office,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 282,231.34,4,0,39.95,Priya,Second Class,Debit Card
+ORD0948,03-Apr-2025,Customer 154,Consumer,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 996,6449.6,4,15,1081.05,Anita,First Class,Cash
+ORD0949,27-Feb-2025,Customer 148,Corporate,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 557,5525.45,6,10,354.37,Anita,Standard,Cash
+ORD0950,27-Dec-2025,Customer 66,Corporate,Karnataka,Bangalore,South,Furniture,Table,Table Model 960,6674.01,6,10,1429.85,Vikram,First Class,Cash
+ORD0951,29-Jul-2025,Customer 32,Home Office,West Bengal,Kolkata,East,Furniture,Chair,Chair Model 890,2825.65,5,5,755.73,Anita,Second Class,Debit Card
+ORD0952,23-Apr-2025,Customer 174,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 938,4107.06,7,0,480.85,Priya,Second Class,Cash
+ORD0953,11-Nov-2025,Customer 169,Consumer,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 719,5452.93,3,0,1564.82,Sneha,Standard,UPI
+ORD0954,26-Jan-2025,Customer 266,Consumer,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 470,9139.84,6,20,419.21,Sneha,Standard,Credit Card
+ORD0955,19-Jun-2025,Customer 212,Consumer,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 666,3043.84,4,5,829.94,Rahul,Standard,UPI
+ORD0956,04-Jun-2025,Customer 13,Consumer,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 746,7955.17,7,0,709.89,Rahul,Standard,Debit Card
+ORD0957,09-Feb-2025,Customer 38,Home Office,West Bengal,Kolkata,East,Furniture,Table,Table Model 839,1485.69,7,10,379.59,Vikram,Standard,UPI
+ORD0958,10-Apr-2025,Customer 160,Corporate,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 535,1136.46,3,20,259.29,Sneha,First Class,UPI
+ORD0959,30-May-2025,Customer 220,Consumer,Maharashtra,Mumbai,West,Office Supplies,Pen,Pen Model 327,1176.86,4,20,174.0,Vikram,First Class,Debit Card
+ORD0960,10-Jul-2025,Customer 280,Home Office,Delhi,New Delhi,North,Office Supplies,Binder,Binder Model 210,3947.6,4,15,856.19,Vikram,Standard,UPI
+ORD0961,20-Jun-2025,Customer 74,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 185,4872.7,6,0,1026.7,Priya,First Class,Credit Card
+ORD0962,31-Aug-2025,Customer 268,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 959,1022.11,4,15,193.3,Sneha,Standard,UPI
+ORD0963,19-Dec-2025,Customer 290,Home Office,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 516,7457.01,5,5,403.63,Priya,Second Class,Credit Card
+ORD0964,29-Dec-2025,Customer 248,Home Office,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 668,3267.56,8,5,409.95,Priya,Standard,Cash
+ORD0965,04-Mar-2025,Customer 86,Consumer,West Bengal,Kolkata,East,Furniture,Table,Table Model 548,7617.49,3,5,1332.94,Priya,Standard,Cash
+ORD0966,05-Jan-2025,Customer 152,Consumer,Delhi,New Delhi,North,Furniture,Bookcase,Bookcase Model 545,1570.68,8,20,211.31,Anita,First Class,Debit Card
+ORD0967,25-Sep-2025,Customer 105,Home Office,Telangana,Hyderabad,South,Office Supplies,Binder,Binder Model 831,5725.34,6,5,460.2,Anita,First Class,Debit Card
+ORD0968,31-Aug-2025,Customer 6,Corporate,Delhi,New Delhi,North,Office Supplies,Paper,Paper Model 526,9285.38,6,5,799.1,Rahul,Standard,Cash
+ORD0969,19-Jun-2025,Customer 49,Consumer,Karnataka,Bangalore,South,Furniture,Table,Table Model 739,2152.82,4,0,397.05,Vikram,First Class,Credit Card
+ORD0970,21-May-2025,Customer 146,Corporate,Karnataka,Bangalore,South,Office Supplies,Binder,Binder Model 698,3580.58,4,0,1009.62,Anita,Second Class,Cash
+ORD0971,21-Apr-2025,Customer 144,Consumer,Maharashtra,Mumbai,West,Technology,Keyboard,Keyboard Model 369,959.27,4,5,67.86,Sneha,Standard,Credit Card
+ORD0972,12-Nov-2025,Customer 243,Consumer,Telangana,Hyderabad,South,Technology,Keyboard,Keyboard Model 272,3435.57,7,20,622.5,Priya,Standard,Credit Card
+ORD0973,27-Jan-2025,Customer 71,Home Office,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 926,1815.22,3,0,237.49,Vikram,Second Class,Cash
+ORD0974,17-Jul-2025,Customer 243,Corporate,Maharashtra,Mumbai,West,Office Supplies,Binder,Binder Model 419,2559.57,2,15,331.02,Sneha,Second Class,UPI
+ORD0975,08-Sep-2025,Customer 129,Home Office,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 223,7171.21,5,15,1255.83,Sneha,Second Class,Debit Card
+ORD0976,20-Apr-2025,Customer 287,Consumer,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 491,7753.3,8,10,1722.19,Anita,Standard,UPI
+ORD0977,08-Jul-2025,Customer 130,Home Office,Tamil Nadu,Chennai,South,Office Supplies,Pen,Pen Model 113,255.02,4,10,31.14,Sneha,Second Class,UPI
+ORD0978,30-Jan-2025,Customer 293,Consumer,West Bengal,Kolkata,East,Office Supplies,Binder,Binder Model 983,4103.28,8,10,445.38,Vikram,First Class,Cash
+ORD0979,20-Mar-2025,Customer 91,Consumer,Delhi,New Delhi,North,Furniture,Table,Table Model 184,574.3,2,0,116.72,Vikram,Standard,UPI
+ORD0980,10-Apr-2025,Customer 9,Corporate,Delhi,New Delhi,North,Technology,Keyboard,Keyboard Model 957,3279.52,1,20,325.88,Anita,First Class,Credit Card
+ORD0981,08-Dec-2025,Customer 32,Consumer,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 297,9417.34,1,15,1309.9,Sneha,Standard,Debit Card
+ORD0982,29-Jul-2025,Customer 89,Home Office,Karnataka,Bangalore,South,Furniture,Table,Table Model 864,2900.15,1,5,629.85,Priya,Second Class,Debit Card
+ORD0983,26-Aug-2025,Customer 46,Consumer,Telangana,Hyderabad,South,Office Supplies,Paper,Paper Model 192,4769.27,6,0,913.54,Rahul,First Class,UPI
+ORD0984,11-Jul-2025,Customer 236,Consumer,Tamil Nadu,Chennai,South,Office Supplies,Binder,Binder Model 998,7713.88,1,0,805.19,Rahul,Second Class,Credit Card
+ORD0985,13-Mar-2025,Customer 290,Corporate,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 523,722.69,5,10,61.07,Rahul,Standard,Debit Card
+ORD0986,01-Jul-2025,Customer 297,Corporate,Tamil Nadu,Chennai,South,Furniture,Table,Table Model 457,7036.07,5,10,444.0,Sneha,Second Class,Credit Card
+ORD0987,11-Aug-2025,Customer 178,Home Office,Karnataka,Bangalore,South,Technology,Monitor,Monitor Model 930,5471.9,3,5,1605.67,Anita,Standard,Debit Card
+ORD0988,28-Aug-2025,Customer 134,Consumer,West Bengal,Kolkata,East,Technology,Keyboard,Keyboard Model 218,1089.42,5,5,119.35,Sneha,First Class,Credit Card
+ORD0989,18-Jan-2025,Customer 166,Home Office,Delhi,New Delhi,North,Furniture,Table,Table Model 207,3848.37,6,15,768.04,Anita,Standard,Credit Card
+ORD0990,03-Jul-2025,Customer 157,Consumer,Delhi,New Delhi,North,Office Supplies,Pen,Pen Model 578,6549.24,6,0,633.82,Sneha,Standard,UPI
+ORD0991,10-May-2025,Customer 192,Home Office,Delhi,New Delhi,North,Technology,Monitor,Monitor Model 445,7363.36,7,15,1793.16,Vikram,First Class,Cash
+ORD0992,25-Jul-2025,Customer 15,Consumer,Maharashtra,Mumbai,West,Furniture,Chair,Chair Model 624,4325.66,2,10,1204.68,Rahul,Second Class,Credit Card
+ORD0993,08-Jun-2025,Customer 73,Corporate,Telangana,Hyderabad,South,Furniture,Chair,Chair Model 569,7927.98,6,0,2319.58,Vikram,Standard,Cash
+ORD0994,05-Apr-2025,Customer 121,Consumer,Karnataka,Bangalore,South,Technology,Laptop,Laptop Model 547,8852.96,4,10,1034.75,Priya,First Class,Credit Card
+ORD0995,30-Aug-2025,Customer 282,Home Office,Tamil Nadu,Chennai,South,Technology,Keyboard,Keyboard Model 503,248.46,6,5,32.59,Rahul,Second Class,Cash
+ORD0996,10-Mar-2025,Customer 205,Corporate,Delhi,New Delhi,North,Technology,Laptop,Laptop Model 389,3998.22,2,10,922.63,Vikram,First Class,Cash
+ORD0997,08-Nov-2025,Customer 92,Consumer,Telangana,Hyderabad,South,Furniture,Table,Table Model 477,6764.79,8,20,248.43,Anita,Second Class,UPI
+ORD0998,23-Jan-2025,Customer 109,Corporate,Telangana,Hyderabad,South,Technology,Monitor,Monitor Model 545,6526.66,2,5,1109.45,Priya,Second Class,Cash
+ORD0999,04-Sep-2025,Customer 18,Corporate,West Bengal,Kolkata,East,Furniture,Table,Table Model 531,2992.65,3,15,609.96,Rahul,Standard,Cash
+ORD1000,21-Feb-2025,Customer 208,Consumer,West Bengal,Kolkata,East,Technology,Laptop,Laptop Model 264,8101.04,8,10,1713.5,Anita,Standard,Cash
